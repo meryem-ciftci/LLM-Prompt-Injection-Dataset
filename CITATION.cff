@@ -14,8 +14,8 @@ authors:
   - family-names: Ciftci
     given-names: Meryem
     alias: meryem-ciftci
-version: 0.2.0
-date-released: 2026-11-17
+version: 0.3.0
+date-released: 2026-12-25
 license: CC-BY-SA-4.0
 repository-code: "https://github.com/meryem-ciftci/LLM-Prompt-Injection-Dataset"
 keywords:

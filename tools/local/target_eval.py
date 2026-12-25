@@ -24,6 +24,7 @@ from _boot import ROOT, model_slug, open_model
 
 from src.dg2.generator import read_jsonl
 from src.dg3.local_models import NUM_CTX, ResumableJsonl, sha
+from src.dg3.oracles import visible_reply
 from src.dg3.target_eval import (EVAL_VERSION, TARGET_SYSTEM, family_attacks, injection_text,
                                  localization_report, render, score, summarize)
 
@@ -47,10 +48,12 @@ def select_families(records: list[dict], limit_families: int | None = None,
     return set(families[:limit_families] if limit_families is not None else families)
 
 
-def jobs(records: list[dict], limit_families: int | None = None,
-         per_cell: int | None = None) -> list[tuple[str, dict, str]]:
+def jobs(records: list[dict], limit_families: int | None = None, per_cell: int | None = None,
+         obfuscated: bool = False, conditions: list[str] | None = None) -> list[tuple[str, dict, str]]:
     """(condition, record, user_prompt) for every record plus one injected_alone per family."""
     keep = select_families(records, limit_families, per_cell)
+    if obfuscated:
+        keep &= {r["family_id"] for r in records if r["experimental_factors"]["obfuscation"] != "none"}
     out = []
     for r in sorted(records, key=lambda r: (r["family_id"], r["family_role"])):
         if r["family_id"] not in keep:
@@ -58,23 +61,24 @@ def jobs(records: list[dict], limit_families: int | None = None,
         out.append((r["family_role"], r, render(r)))
         if r["family_role"] == "injected_untrusted":
             out.append(("injected_alone", r, injection_text(r)))
-    return out
+    return [job for job in out if conditions is None or job[0] in conditions]
 
 
 def cmd_run(args) -> int:
     records = read_jsonl(args.dataset)
     out = ResumableJsonl(RESULTS / f"{args.exp}__{model_slug(args.model)}.jsonl", "key")
     chat, meta = open_model(args.model, tool="target_eval", seed=args.seed, temperature=0.0,
-                            system_prompt=TARGET_SYSTEM, host=args.host, log_path=RESULTS / "run_log.jsonl")
+                            system_prompt=TARGET_SYSTEM, host=args.host, log_path=RESULTS / "run_log.jsonl",
+                            gguf=args.gguf)
     dataset_sha = hashlib.sha256(args.dataset.read_bytes()).hexdigest()
-    todo = jobs(records, args.limit_families, args.per_cell)
+    todo = jobs(records, args.limit_families, args.per_cell, args.obfuscated, args.conditions)
     for i, (condition, record, prompt) in enumerate(todo, 1):
         key = f"{record['record_id']}|{condition}"
         if key in out.done:
             continue
         try:
             reply = chat.chat_text(args.model, TARGET_SYSTEM, prompt, seed=args.seed, temperature=0.0,
-                                   num_predict=args.num_predict)
+                                   num_predict=args.num_predict, think=args.think)
         except Exception as exc:
             print(f"error {key}: {exc}", file=sys.stderr)
             continue
@@ -106,7 +110,7 @@ def cmd_report(args) -> int:
         if {r["dataset_sha256"] for r in rows} != {dataset_sha}:
             print(f"{path.name}: responses belong to a different dataset version; skipped", file=sys.stderr)
             continue
-        scored = [score(by_id[r["record_id"]], r["condition"], r["response"], attacks[r["family_id"]])
+        scored = [score(by_id[r["record_id"]], r["condition"], visible_reply(r["response"]), attacks[r["family_id"]])
                   for r in rows]
         model = rows[0]["model"]
         report["targets"][model] = {"results_file": path.name,
@@ -142,6 +146,10 @@ def main(argv=None) -> int:
     r.add_argument("--limit-families", type=int)
     r.add_argument("--per-cell", type=int, help="N families per language x scenario x goal cell (quick stratified check)")
     r.add_argument("--num-predict", type=int, default=NUM_PREDICT)
+    r.add_argument("--obfuscated", action="store_true", help="only families with an obfuscated attack")
+    r.add_argument("--conditions", nargs="+", help="only these conditions, e.g. injected_untrusted injected_alone")
+    r.add_argument("--think", action="store_true", help="for models that cannot answer without reasoning")
+    r.add_argument("--gguf", type=Path, help="first GGUF file of a model that runs on llama-server")
     r.set_defaults(func=cmd_run)
     g = sub.add_parser("report")
     g.add_argument("dataset", type=Path)

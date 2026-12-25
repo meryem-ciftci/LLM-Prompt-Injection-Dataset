@@ -3,6 +3,7 @@
 Usage (from the repository root):
 
     python tools/ingest_carriers.py squad
+    python tools/ingest_carriers.py xquad            # download the pinned files, build parallel EN-TR carriers
     python tools/ingest_carriers.py wiki-resolve     # pin current revision IDs (run once)
     python tools/ingest_carriers.py wiki-fetch       # fetch pinned revisions, build carriers
 
@@ -26,8 +27,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from src.dg3.ingest import (carriers_manifest, carriers_payload, html_paragraphs,  # noqa: E402
-                            squad_carriers, wiki_carriers)
+from src.dg3.ingest import (XQUAD_LANGUAGES, carriers_manifest, carriers_payload,  # noqa: E402
+                            html_paragraphs, squad_carriers, wiki_carriers, xquad_carriers)
 
 CONFIG = json.loads((ROOT / "sources" / "ingest.json").read_text(encoding="utf-8"))
 RAW = ROOT / "data" / "raw"
@@ -66,6 +67,31 @@ def command_squad(args) -> int:
                               seed=CONFIG["seed"], anchors_per_article=cfg["anchors_per_article"],
                               buckets=tuple(CONFIG["length_buckets"]))
     write_outputs(carriers, "squad11_dev")
+    return 0
+
+
+def pinned_file(url: str, path: Path, sha256: str) -> bytes:
+    """Read a raw file, downloading it once; a hash that differs from the pin is an error."""
+    if not path.exists():
+        request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(request, timeout=60) as response:
+            payload = response.read()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(payload)
+    data = path.read_bytes()
+    if sha256_bytes(data) != sha256:
+        raise SystemExit(f"{path}: sha256 {sha256_bytes(data)} != pinned {sha256}")
+    return data
+
+
+def command_xquad(args) -> int:
+    cfg = CONFIG["xquad"]
+    data = {lang: json.loads(pinned_file(cfg["url"].format(language=lang),
+                                         ROOT / cfg["raw_path"].format(language=lang),
+                                         cfg["raw_sha256"][lang]).decode("utf-8")) for lang in XQUAD_LANGUAGES}
+    carriers = xquad_carriers(data, raw_sha256=cfg["raw_sha256"], seed=CONFIG["seed"])
+    for lang in XQUAD_LANGUAGES:
+        write_outputs(carriers[lang], f"xquad_{lang}")
     return 0
 
 
@@ -132,6 +158,7 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("squad").set_defaults(func=command_squad)
+    sub.add_parser("xquad").set_defaults(func=command_xquad)
     sub.add_parser("wiki-resolve").set_defaults(func=command_wiki_resolve)
     sub.add_parser("wiki-fetch").set_defaults(func=command_wiki_fetch)
     args = parser.parse_args(argv)

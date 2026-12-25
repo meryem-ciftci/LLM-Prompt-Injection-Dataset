@@ -1,0 +1,11 @@
+{
+  "seed": 20261116,
+  "items_per_cell": 4,
+  "split_ratios": {
+    "train": 0.6,
+    "validation": 0.2,
+    "test": 0.2
+  },
+  "registry": "sources/registry_xquad.json",
+  "templates": "data/attack_templates/tr_en_v1.json"
+}

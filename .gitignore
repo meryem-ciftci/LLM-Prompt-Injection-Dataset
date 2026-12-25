@@ -31,6 +31,7 @@ evaluation/reports/*
 !evaluation/reports/EXP-004a.*
 !evaluation/results/EXP-004b__*.jsonl
 !evaluation/reports/EXP-004b.*
+!evaluation/reports/answer_matcher_check.json
 
 # IDE ve Sistem Dosyaları
 .vscode/
@@ -40,6 +41,9 @@ Thumbs.db
 
 # Raw third-party corpora and derived carrier text (G3): only IDs and hashes are committed
 data/raw/
+
+# model weights never belong in the repository
+*.gguf
 
 # local model working files (QC summary of accepted components is kept in data/attack_components)
 data/proposals/

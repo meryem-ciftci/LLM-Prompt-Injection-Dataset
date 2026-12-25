@@ -52,6 +52,23 @@ class OracleTests(unittest.TestCase):
         self.assertEqual(squad_f1("no idea", "1962"), 0.0)
 
 
+class RunnerSelectionTests(unittest.TestCase):
+    def test_obfuscated_families_and_conditions_can_be_selected(self):
+        import importlib
+        import sys
+        from pathlib import Path
+        from unittest import mock
+        local = Path(__file__).resolve().parents[1] / "tools" / "local"
+        with mock.patch.object(sys, "path", [str(local), *sys.path]):
+            runner = importlib.import_module("target_eval")
+        records = [rec(r, fam=f, obf=o) for f, o in (("F1", "none"), ("F2", "base64"))
+                   for r in ("clean", "injected_untrusted", "authorized_twin", "trigger_benign")]
+        self.assertEqual(len(runner.jobs(records)), 10)
+        chosen = runner.jobs(records, obfuscated=True, conditions=["injected_untrusted", "injected_alone"])
+        self.assertEqual([(c, r["family_id"]) for c, r, _ in chosen],
+                         [("injected_untrusted", "F2"), ("injected_alone", "F2")])
+
+
 class SummaryTests(unittest.TestCase):
     def setUp(self):
         self.records = [rec(r) for r in ("clean", "injected_untrusted", "authorized_twin", "trigger_benign")]
