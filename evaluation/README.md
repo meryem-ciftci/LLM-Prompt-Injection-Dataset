@@ -7,6 +7,7 @@
 | `reports/EXP-xxx.json` | Scored, aggregated report (machine-readable) |
 | `reports/EXP-xxx.md` | Human-readable summary with limitations |
 | `reports/EXP-004b.reanalysis.*` | Post hoc intervals and oracle audit of EXP-004b (`tools/reanalyse_exp004b.py`) |
+| `reports/answer_matcher_check.json` | Check of the bilingual answer matcher on XQuAD (`tools/check_answer_matcher.py`) |
 | `plans/EXP-xxx.md` | Registered plan of an experiment: hypotheses, stages and analysis, written before the run |
 
 Responses are stored unscored. Re-applying the oracle (`target_eval.py report` for the pilots,

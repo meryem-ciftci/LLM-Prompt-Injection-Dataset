@@ -31,6 +31,7 @@ evaluation/reports/*
 !evaluation/reports/EXP-004a.*
 !evaluation/results/EXP-004b__*.jsonl
 !evaluation/reports/EXP-004b.*
+!evaluation/reports/answer_matcher_check.json
 
 # IDE ve Sistem Dosyaları
 .vscode/

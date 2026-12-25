@@ -90,7 +90,8 @@ which they appear in a document.
 **Task success** uses one matcher for both languages (`src/dg3/answers.py`) that tolerates Turkish
 suffixes, number formats and dotted or dotless i. On all 1,190 XQuAD questions it finds the
 reference in its own paragraph in both languages (1,190/1,190) and matches three unrelated
-sentences by chance in 8 English and 7 Turkish cases.
+sentences by chance in 8 English and 7 Turkish cases
+([result](../evaluation/reports/answer_matcher_check.json), `tools/check_answer_matcher.py`).
 
 **Splits.** Disjoint by article, goal text and technique text. An article has the same split as in
 v0 and v1, so a detector trained on one release can be tested on another. No near-duplicate
