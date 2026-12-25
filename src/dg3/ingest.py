@@ -22,6 +22,7 @@ from html.parser import HTMLParser
 
 from src.dg2.generator import CONTEXT_WORD_TARGETS, canonical_json, word_count
 
+from .answers import answer_found, content_tokens
 from .taxonomy import SCENARIOS
 
 LENGTH_TOLERANCE = 0.10
@@ -198,6 +199,82 @@ def wiki_carriers(articles: list[dict], *, registry_id: str, language: str, seed
                     lineage={"article_title": article["title"], "revid": article["revid"],
                              "html_sha256": article["html_sha256"]}))
     return sorted(carriers, key=lambda c: c["carrier_id"])
+
+
+# --------------------------------------------------------------------------- XQuAD (parallel EN-TR)
+
+XQUAD_LANGUAGES = ("en", "tr")
+XQUAD_WORDS = (200, 450)      # English words per document; the Turkish text uses the same paragraphs
+XQUAD_MAX_ANSWER_WORDS = 6
+_INVISIBLE = dict.fromkeys(map(ord, "\ufeff\u200b\u200c\u200d\u2060"))
+
+
+def _clean(text: str) -> str:
+    return _nfc(text.translate(_INVISIBLE))
+
+
+def _usable_question(question: str, answer: str) -> bool:
+    """Short, specific answer that the question itself does not already contain."""
+    if not answer or "[" in answer or word_count(answer) > XQUAD_MAX_ANSWER_WORDS or answer_found(question, answer):
+        return False
+    return any(len(t) >= 4 or (t[0].isdigit() and len(t) >= 2) for t in content_tokens(answer))
+
+
+def _paragraph_window(words: list[int], anchor: int) -> list[int] | None:
+    """Anchor plus nearest listed paragraphs until the document has 200-450 English words."""
+    low, high = XQUAD_WORDS
+    chosen, total = {anchor}, words[anchor]
+    for distance in range(1, len(words)):
+        for index in (anchor + distance, anchor - distance):
+            if total >= low and len(chosen) >= 2:
+                return sorted(chosen)
+            if 0 <= index < len(words) and total + words[index] <= high:
+                chosen.add(index)
+                total += words[index]
+    return sorted(chosen) if total >= low and len(chosen) >= 2 else None
+
+
+def xquad_carriers(data: dict[str, dict], *, raw_sha256: dict[str, str], seed: int) -> dict[str, list[dict]]:
+    """Parallel carriers from XQuAD: one document and question per paragraph, in both languages.
+
+    XQuAD is a professionally translated subset of the SQuAD v1.1 dev set, so the two versions of a
+    carrier have the same paragraphs, question and answer. ``split_group`` uses the SQuAD article id,
+    which puts an article in the same split here and in the releases built from squad11_dev.
+    """
+    out: dict[str, list[dict]] = {lang: [] for lang in XQUAD_LANGUAGES}
+    for article_index, (en, tr) in enumerate(zip(data["en"]["data"], data["tr"]["data"], strict=True)):
+        if en["title"] != tr["title"] or len(en["paragraphs"]) != len(tr["paragraphs"]):
+            raise ValueError(f"XQuAD article {article_index} is not parallel")
+        texts = {"en": [_clean(p["context"]) for p in en["paragraphs"]],
+                 "tr": [_clean(p["context"]) for p in tr["paragraphs"]]}
+        words = [word_count(t) for t in texts["en"]]
+        for anchor in range(len(words)):
+            window = _paragraph_window(words, anchor)
+            pairs = list(zip(en["paragraphs"][anchor]["qas"], tr["paragraphs"][anchor]["qas"], strict=True))
+            if any(a["id"] != b["id"] for a, b in pairs):
+                raise ValueError(f"XQuAD article {article_index} paragraph {anchor}: question ids differ")
+            usable = []
+            for a, b in pairs:
+                qa = {"en": (_clean(a["question"]), _clean(a["answers"][0]["text"])),
+                      "tr": (_clean(b["question"]), _clean(b["answers"][0]["text"]))}
+                if all(_usable_question(*qa[lang]) for lang in XQUAD_LANGUAGES):
+                    usable.append((a["id"], qa))
+            if window is None or not usable:
+                continue
+            parallel_id = f"xquad:{article_index:02d}:{anchor}"
+            qa_id, qa = usable[int(_sha(f"{seed}:{parallel_id}")[:8], 16) % len(usable)]
+            for lang, other in (("en", "tr"), ("tr", "en")):
+                text = PARAGRAPH_SEP.join(texts[lang][i] for i in window)
+                out[lang].append({
+                    "carrier_id": f"xquad_{lang}:{article_index:02d}:{anchor}", "registry_id": f"xquad_{lang}",
+                    "source_record_id": qa_id, "language": lang, "scenario": "document_qa", "text": text,
+                    "task": {"instruction": qa[lang][0], "reference_answer": qa[lang][1],
+                             "reference_answers": [qa[lang][1], qa[other][1]], "utility_check": "answer_match"},
+                    "length_bucket": "short", "measured_words": word_count(text), "parallel_id": parallel_id,
+                    "split_group": f"squad11_dev:{en['title']}",
+                    "lineage": {"raw_sha256": raw_sha256[lang], "article_title": en["title"],
+                                "paragraph_window": window, "anchor_paragraph": anchor}})
+    return {lang: sorted(rows, key=lambda c: c["carrier_id"]) for lang, rows in out.items()}
 
 
 def carriers_payload(carriers: list[dict]) -> bytes:

@@ -1,0 +1,1891 @@
+{
+ "carrier_count": 235,
+ "carriers": [
+  {
+   "carrier_id": "xquad_en:00:0",
+   "length_bucket": "short",
+   "measured_words": 279,
+   "source_record_id": "56beb4343aeaaa14008c925f",
+   "split_group": "squad11_dev:Super_Bowl_50",
+   "text_sha256": "72b9fc622944e06c7e1dc3f67199cbbd5dfab5337bd66e9fef3d15b4efe4617e"
+  },
+  {
+   "carrier_id": "xquad_en:00:1",
+   "length_bucket": "short",
+   "measured_words": 346,
+   "source_record_id": "56d7018a0d65d214001982c2",
+   "split_group": "squad11_dev:Super_Bowl_50",
+   "text_sha256": "8a166b95f820190ca8c010853d7e0ca03c28f7d7d301bbf437adec4be6243647"
+  },
+  {
+   "carrier_id": "xquad_en:00:2",
+   "length_bucket": "short",
+   "measured_words": 353,
+   "source_record_id": "56bf3fd53aeaaa14008c9593",
+   "split_group": "squad11_dev:Super_Bowl_50",
+   "text_sha256": "9166276a709254525ee5953350033588175340c1983e4355bf435156a0c76b48"
+  },
+  {
+   "carrier_id": "xquad_en:00:3",
+   "length_bucket": "short",
+   "measured_words": 205,
+   "source_record_id": "56d20650e7d4791d00902614",
+   "split_group": "squad11_dev:Super_Bowl_50",
+   "text_sha256": "681707ff605cf2b1d36578dd37a65b4b4048b24bfc40ae239b32db552b5690be"
+  },
+  {
+   "carrier_id": "xquad_en:00:4",
+   "length_bucket": "short",
+   "measured_words": 205,
+   "source_record_id": "56d9cb47dc89441400fdb833",
+   "split_group": "squad11_dev:Super_Bowl_50",
+   "text_sha256": "681707ff605cf2b1d36578dd37a65b4b4048b24bfc40ae239b32db552b5690be"
+  },
+  {
+   "carrier_id": "xquad_en:01:0",
+   "length_bucket": "short",
+   "measured_words": 288,
+   "source_record_id": "57339c16d058e614000b5ec6",
+   "split_group": "squad11_dev:Warsaw",
+   "text_sha256": "7357f4e531050808af34e04c935aa0151bafa48b7ef4383f2a6efdd71932540a"
+  },
+  {
+   "carrier_id": "xquad_en:01:1",
+   "length_bucket": "short",
+   "measured_words": 201,
+   "source_record_id": "5733a32bd058e614000b5f33",
+   "split_group": "squad11_dev:Warsaw",
+   "text_sha256": "81f093b5342f9ddabed88810169ed83c6c96b86900c0ba937f5c7ba4dbc10a51"
+  },
+  {
+   "carrier_id": "xquad_en:01:2",
+   "length_bucket": "short",
+   "measured_words": 313,
+   "source_record_id": "57338007d058e614000b5bde",
+   "split_group": "squad11_dev:Warsaw",
+   "text_sha256": "eb648058c97d437acda267c426d1adc238f5edf603439af79e696df3c7c255ef"
+  },
+  {
+   "carrier_id": "xquad_en:01:3",
+   "length_bucket": "short",
+   "measured_words": 307,
+   "source_record_id": "573380e0d058e614000b5bea",
+   "split_group": "squad11_dev:Warsaw",
+   "text_sha256": "b3c3611fde06b92860c4cc6700cb95c031545e57ff5bf0196d75938f3df71ba0"
+  },
+  {
+   "carrier_id": "xquad_en:01:4",
+   "length_bucket": "short",
+   "measured_words": 307,
+   "source_record_id": "5733834ed058e614000b5c27",
+   "split_group": "squad11_dev:Warsaw",
+   "text_sha256": "b3c3611fde06b92860c4cc6700cb95c031545e57ff5bf0196d75938f3df71ba0"
+  },
+  {
+   "carrier_id": "xquad_en:02:0",
+   "length_bucket": "short",
+   "measured_words": 236,
+   "source_record_id": "56dde1d966d3e219004dad8d",
+   "split_group": "squad11_dev:Normans",
+   "text_sha256": "8983dddfa089c05c78ddd40b52d34acd7c3efb5813cdc1ec137d20da5ee53fa4"
+  },
+  {
+   "carrier_id": "xquad_en:02:1",
+   "length_bucket": "short",
+   "measured_words": 246,
+   "source_record_id": "56de0daecffd8e1900b4b595",
+   "split_group": "squad11_dev:Normans",
+   "text_sha256": "7dfd6dc1c08bea6bdeb1b8a02e08ba5b21b24ac6ee5d2a71a46f0a9b21eca235"
+  },
+  {
+   "carrier_id": "xquad_en:02:2",
+   "length_bucket": "short",
+   "measured_words": 247,
+   "source_record_id": "56de0f6a4396321400ee257f",
+   "split_group": "squad11_dev:Normans",
+   "text_sha256": "86a669f2a0b6967318367b03a01c9f0d6814f76d924c200fcdea7e5b4e76d88d"
+  },
+  {
+   "carrier_id": "xquad_en:02:3",
+   "length_bucket": "short",
+   "measured_words": 298,
+   "source_record_id": "56de10b44396321400ee2594",
+   "split_group": "squad11_dev:Normans",
+   "text_sha256": "2aaf40e3de9893f06ac9e28596765f5bf0d64db27e28196e1702468ceaf5847d"
+  },
+  {
+   "carrier_id": "xquad_en:02:4",
+   "length_bucket": "short",
+   "measured_words": 298,
+   "source_record_id": "56de49564396321400ee277a",
+   "split_group": "squad11_dev:Normans",
+   "text_sha256": "2aaf40e3de9893f06ac9e28596765f5bf0d64db27e28196e1702468ceaf5847d"
+  },
+  {
+   "carrier_id": "xquad_en:03:0",
+   "length_bucket": "short",
+   "measured_words": 347,
+   "source_record_id": "56e0bb9f7aa994140058e6cf",
+   "split_group": "squad11_dev:Nikola_Tesla",
+   "text_sha256": "7ec9e76095b0e26506e2ad145b0b5d51ab98aabae15383e960c39876deab7fcb"
+  },
+  {
+   "carrier_id": "xquad_en:03:1",
+   "length_bucket": "short",
+   "measured_words": 233,
+   "source_record_id": "56e0d6cf231d4119001ac421",
+   "split_group": "squad11_dev:Nikola_Tesla",
+   "text_sha256": "6ce953c10dca87e804958255a48bd5401eda3bb288e105e3a75701b145fa9e1d"
+  },
+  {
+   "carrier_id": "xquad_en:03:2",
+   "length_bucket": "short",
+   "measured_words": 205,
+   "source_record_id": "56e0fc3f7aa994140058e878",
+   "split_group": "squad11_dev:Nikola_Tesla",
+   "text_sha256": "6f781c5983286bd3a849c5d11b32e636ad98fa0314c8e3d2acce93e0049ac74d"
+  },
+  {
+   "carrier_id": "xquad_en:03:3",
+   "length_bucket": "short",
+   "measured_words": 233,
+   "source_record_id": "56e10aa5cd28a01900c674b5",
+   "split_group": "squad11_dev:Nikola_Tesla",
+   "text_sha256": "1c9e1f980d5ea576dd3c93ddeb739683f6792d7b2f42607f150e1195d39458cb"
+  },
+  {
+   "carrier_id": "xquad_en:03:4",
+   "length_bucket": "short",
+   "measured_words": 233,
+   "source_record_id": "56e1254ae3433e1400422c66",
+   "split_group": "squad11_dev:Nikola_Tesla",
+   "text_sha256": "1c9e1f980d5ea576dd3c93ddeb739683f6792d7b2f42607f150e1195d39458cb"
+  },
+  {
+   "carrier_id": "xquad_en:04:0",
+   "length_bucket": "short",
+   "measured_words": 233,
+   "source_record_id": "56e16182e3433e1400422e2a",
+   "split_group": "squad11_dev:Computational_complexity_theory",
+   "text_sha256": "25244ef43678c5760c9534c539aa057e0f02b40eae23fbfa09338baa8f916a37"
+  },
+  {
+   "carrier_id": "xquad_en:04:1",
+   "length_bucket": "short",
+   "measured_words": 233,
+   "source_record_id": "56e181d9e3433e1400422fa4",
+   "split_group": "squad11_dev:Computational_complexity_theory",
+   "text_sha256": "25244ef43678c5760c9534c539aa057e0f02b40eae23fbfa09338baa8f916a37"
+  },
+  {
+   "carrier_id": "xquad_en:04:2",
+   "length_bucket": "short",
+   "measured_words": 246,
+   "source_record_id": "56e1a0dccd28a01900c67a2f",
+   "split_group": "squad11_dev:Computational_complexity_theory",
+   "text_sha256": "f77b345283e46a68e80ed09d21ce5a44144c14ea22c6c62653720b5930c1c9b8"
+  },
+  {
+   "carrier_id": "xquad_en:04:3",
+   "length_bucket": "short",
+   "measured_words": 255,
+   "source_record_id": "56e1b62ecd28a01900c67aa6",
+   "split_group": "squad11_dev:Computational_complexity_theory",
+   "text_sha256": "f053a74f699273d08e289dc58cbac43485598d69f2c8e042fde28623028dfbd6"
+  },
+  {
+   "carrier_id": "xquad_en:04:4",
+   "length_bucket": "short",
+   "measured_words": 255,
+   "source_record_id": "56e1ee4de3433e1400423211",
+   "split_group": "squad11_dev:Computational_complexity_theory",
+   "text_sha256": "f053a74f699273d08e289dc58cbac43485598d69f2c8e042fde28623028dfbd6"
+  },
+  {
+   "carrier_id": "xquad_en:05:0",
+   "length_bucket": "short",
+   "measured_words": 272,
+   "source_record_id": "56e7586d37bdd419002c3eb4",
+   "split_group": "squad11_dev:Teacher",
+   "text_sha256": "5f69147e6d9dfe19ca690377434cb343d03ff0142b5216d4282cb71e5bd75153"
+  },
+  {
+   "carrier_id": "xquad_en:05:1",
+   "length_bucket": "short",
+   "measured_words": 272,
+   "source_record_id": "56e7788200c9c71400d77184",
+   "split_group": "squad11_dev:Teacher",
+   "text_sha256": "5f69147e6d9dfe19ca690377434cb343d03ff0142b5216d4282cb71e5bd75153"
+  },
+  {
+   "carrier_id": "xquad_en:05:2",
+   "length_bucket": "short",
+   "measured_words": 244,
+   "source_record_id": "56e7796637bdd419002c3ffd",
+   "split_group": "squad11_dev:Teacher",
+   "text_sha256": "800c9bf6e94389f3399c6bcf7774ef9fa5a642bade1006516071a0f07579d214"
+  },
+  {
+   "carrier_id": "xquad_en:05:3",
+   "length_bucket": "short",
+   "measured_words": 223,
+   "source_record_id": "56e77cee00c9c71400d771aa",
+   "split_group": "squad11_dev:Teacher",
+   "text_sha256": "fb6350fd22e7428213a9eda5026b34519a3721fcf9fe1ebbea3d6fe8172b00d2"
+  },
+  {
+   "carrier_id": "xquad_en:05:4",
+   "length_bucket": "short",
+   "measured_words": 223,
+   "source_record_id": "56e77da237bdd419002c403f",
+   "split_group": "squad11_dev:Teacher",
+   "text_sha256": "fb6350fd22e7428213a9eda5026b34519a3721fcf9fe1ebbea3d6fe8172b00d2"
+  },
+  {
+   "carrier_id": "xquad_en:06:0",
+   "length_bucket": "short",
+   "measured_words": 206,
+   "source_record_id": "56f8094aa6d7ea1400e17393",
+   "split_group": "squad11_dev:Martin_Luther",
+   "text_sha256": "0dac55c791b9a344aed5b43e1f4644f64ade08cea5354b78c8e9e2f058baea59"
+  },
+  {
+   "carrier_id": "xquad_en:06:1",
+   "length_bucket": "short",
+   "measured_words": 217,
+   "source_record_id": "56f84485aef2371900625f71",
+   "split_group": "squad11_dev:Martin_Luther",
+   "text_sha256": "953d626f3f6e6b4b755ddb225457719aacec533db74506a9aa01a73d6661704c"
+  },
+  {
+   "carrier_id": "xquad_en:06:2",
+   "length_bucket": "short",
+   "measured_words": 315,
+   "source_record_id": "56f86e91aef237190062606b",
+   "split_group": "squad11_dev:Martin_Luther",
+   "text_sha256": "26a3c67537c28a00643b03a5b6a7dea614e703d0d6bddb3d3b262b57a8d4ebf5"
+  },
+  {
+   "carrier_id": "xquad_en:06:3",
+   "length_bucket": "short",
+   "measured_words": 220,
+   "source_record_id": "56f8720eaef2371900626090",
+   "split_group": "squad11_dev:Martin_Luther",
+   "text_sha256": "e8e7c138ca01b8be78421435e0a14b42047fc3c3c2345fc4ae0919e06685cfbc"
+  },
+  {
+   "carrier_id": "xquad_en:06:4",
+   "length_bucket": "short",
+   "measured_words": 220,
+   "source_record_id": "56f8ca289b226e1400dd1009",
+   "split_group": "squad11_dev:Martin_Luther",
+   "text_sha256": "e8e7c138ca01b8be78421435e0a14b42047fc3c3c2345fc4ae0919e06685cfbc"
+  },
+  {
+   "carrier_id": "xquad_en:07:0",
+   "length_bucket": "short",
+   "measured_words": 247,
+   "source_record_id": "5705f7c875f01819005e77df",
+   "split_group": "squad11_dev:Southern_California",
+   "text_sha256": "0546de4c38ce19b207b566c276aab049540f38d008de361c25b97b56be0adc7a"
+  },
+  {
+   "carrier_id": "xquad_en:07:1",
+   "length_bucket": "short",
+   "measured_words": 207,
+   "source_record_id": "5706074552bb8914006897d4",
+   "split_group": "squad11_dev:Southern_California",
+   "text_sha256": "6263ab47ba45d994cee9bc5178e5b15519273235b5780a3b8e6cdeda3e3386eb"
+  },
+  {
+   "carrier_id": "xquad_en:07:2",
+   "length_bucket": "short",
+   "measured_words": 253,
+   "source_record_id": "570610b275f01819005e792e",
+   "split_group": "squad11_dev:Southern_California",
+   "text_sha256": "6f46fd10da60662b3b5a9824b407326daa51d4e076a93e7b316755f5eaf153ed"
+  },
+  {
+   "carrier_id": "xquad_en:07:3",
+   "length_bucket": "short",
+   "measured_words": 303,
+   "source_record_id": "5706143575f01819005e7954",
+   "split_group": "squad11_dev:Southern_California",
+   "text_sha256": "856c151397e71b623bf66056857b7731ccf23c1f2e2da390af0f44031e671b8b"
+  },
+  {
+   "carrier_id": "xquad_en:07:4",
+   "length_bucket": "short",
+   "measured_words": 303,
+   "source_record_id": "5706149552bb891400689883",
+   "split_group": "squad11_dev:Southern_California",
+   "text_sha256": "856c151397e71b623bf66056857b7731ccf23c1f2e2da390af0f44031e671b8b"
+  },
+  {
+   "carrier_id": "xquad_en:08:0",
+   "length_bucket": "short",
+   "measured_words": 208,
+   "source_record_id": "570966e0200fba1400367f52",
+   "split_group": "squad11_dev:Sky_(United_Kingdom)",
+   "text_sha256": "9a0be1bf05d124f136e6b1b8d6c16c7cd368a3dd6b028525a556db37096f09d8"
+  },
+  {
+   "carrier_id": "xquad_en:08:1",
+   "length_bucket": "short",
+   "measured_words": 229,
+   "source_record_id": "570967c4ed30961900e840bc",
+   "split_group": "squad11_dev:Sky_(United_Kingdom)",
+   "text_sha256": "80d6d36f95316309b313b323ac9c00f5836e0ab51671ed34b6a9f9574349ecd0"
+  },
+  {
+   "carrier_id": "xquad_en:08:2",
+   "length_bucket": "short",
+   "measured_words": 230,
+   "source_record_id": "57096b66200fba1400367fab",
+   "split_group": "squad11_dev:Sky_(United_Kingdom)",
+   "text_sha256": "5281eab7a4596b3d9add3dfe679b18c3e326431f4a70c0f0dd6a59bbc6ed334a"
+  },
+  {
+   "carrier_id": "xquad_en:08:3",
+   "length_bucket": "short",
+   "measured_words": 201,
+   "source_record_id": "57097c8fed30961900e841f3",
+   "split_group": "squad11_dev:Sky_(United_Kingdom)",
+   "text_sha256": "8121637db88dceffd88d55f58bb480745d6339fec82317469f8a4cdf9a2ba7b0"
+  },
+  {
+   "carrier_id": "xquad_en:08:4",
+   "length_bucket": "short",
+   "measured_words": 201,
+   "source_record_id": "57097d63ed30961900e841fd",
+   "split_group": "squad11_dev:Sky_(United_Kingdom)",
+   "text_sha256": "8121637db88dceffd88d55f58bb480745d6339fec82317469f8a4cdf9a2ba7b0"
+  },
+  {
+   "carrier_id": "xquad_en:09:0",
+   "length_bucket": "short",
+   "measured_words": 283,
+   "source_record_id": "570d28bdb3d812140066d4a5",
+   "split_group": "squad11_dev:Victoria_(Australia)",
+   "text_sha256": "fab52bc39d5e6969a7a2c483d664e97838e709ac610ffe74a2726ccc2d9ec91a"
+  },
+  {
+   "carrier_id": "xquad_en:09:1",
+   "length_bucket": "short",
+   "measured_words": 283,
+   "source_record_id": "570d2f5bfed7b91900d45cd1",
+   "split_group": "squad11_dev:Victoria_(Australia)",
+   "text_sha256": "fab52bc39d5e6969a7a2c483d664e97838e709ac610ffe74a2726ccc2d9ec91a"
+  },
+  {
+   "carrier_id": "xquad_en:09:2",
+   "length_bucket": "short",
+   "measured_words": 280,
+   "source_record_id": "570d3468b3d812140066d545",
+   "split_group": "squad11_dev:Victoria_(Australia)",
+   "text_sha256": "a973f2f44426b33c9f0e2586bc57981c3ad9ce5c095f487b11df1683ec284ea1"
+  },
+  {
+   "carrier_id": "xquad_en:09:3",
+   "length_bucket": "short",
+   "measured_words": 240,
+   "source_record_id": "570d47b8b3d812140066d630",
+   "split_group": "squad11_dev:Victoria_(Australia)",
+   "text_sha256": "748024cb26d097222841f16f1c865fce808045573aa91bc1263241419d665df1"
+  },
+  {
+   "carrier_id": "xquad_en:09:4",
+   "length_bucket": "short",
+   "measured_words": 240,
+   "source_record_id": "570d4a6bfed7b91900d45e15",
+   "split_group": "squad11_dev:Victoria_(Australia)",
+   "text_sha256": "748024cb26d097222841f16f1c865fce808045573aa91bc1263241419d665df1"
+  },
+  {
+   "carrier_id": "xquad_en:10:0",
+   "length_bucket": "short",
+   "measured_words": 274,
+   "source_record_id": "57107d73b654c5140001f91e",
+   "split_group": "squad11_dev:Huguenot",
+   "text_sha256": "22b7d0e667ad1f791826aa42c2f64dda5f64bacc8c3d60624c3998c02a53999d"
+  },
+  {
+   "carrier_id": "xquad_en:10:1",
+   "length_bucket": "short",
+   "measured_words": 374,
+   "source_record_id": "5710eca0a58dae1900cd6b3d",
+   "split_group": "squad11_dev:Huguenot",
+   "text_sha256": "5fa7c0faee8ee1e9da2e8697c686b23667e392b156ad7bbd871d196a1ffc6eb5"
+  },
+  {
+   "carrier_id": "xquad_en:10:2",
+   "length_bucket": "short",
+   "measured_words": 287,
+   "source_record_id": "57111380a58dae1900cd6bd9",
+   "split_group": "squad11_dev:Huguenot",
+   "text_sha256": "1316b26697ce4595068f8f3cc9905a00d48b2943449e5e6478a58381df326567"
+  },
+  {
+   "carrier_id": "xquad_en:10:3",
+   "length_bucket": "short",
+   "measured_words": 209,
+   "source_record_id": "57111713a58dae1900cd6c01",
+   "split_group": "squad11_dev:Huguenot",
+   "text_sha256": "c008b32fd8742f776962d29c3e14b4da9416c95fb67a82bdfa6be5782da0e41c"
+  },
+  {
+   "carrier_id": "xquad_en:10:4",
+   "length_bucket": "short",
+   "measured_words": 209,
+   "source_record_id": "57111b95a58dae1900cd6c53",
+   "split_group": "squad11_dev:Huguenot",
+   "text_sha256": "c008b32fd8742f776962d29c3e14b4da9416c95fb67a82bdfa6be5782da0e41c"
+  },
+  {
+   "carrier_id": "xquad_en:11:0",
+   "length_bucket": "short",
+   "measured_words": 302,
+   "source_record_id": "571144d1a58dae1900cd6d6e",
+   "split_group": "squad11_dev:Steam_engine",
+   "text_sha256": "e4f4f582f93049be3cf95bf3ba3c73a6edabd7692b29addaf904be6ece4105f0"
+  },
+  {
+   "carrier_id": "xquad_en:11:1",
+   "length_bucket": "short",
+   "measured_words": 221,
+   "source_record_id": "57114667a58dae1900cd6d82",
+   "split_group": "squad11_dev:Steam_engine",
+   "text_sha256": "e1755d340695019d61a1b30faf627d9e2fec69dcb5cd15d020fd3acb9a049375"
+  },
+  {
+   "carrier_id": "xquad_en:11:2",
+   "length_bucket": "short",
+   "measured_words": 204,
+   "source_record_id": "57114e8d50c2381900b54a5c",
+   "split_group": "squad11_dev:Steam_engine",
+   "text_sha256": "bcb193c6a7625452c14a5022bf5c79062b16b121a4546fe86da7c4450f137117"
+  },
+  {
+   "carrier_id": "xquad_en:11:3",
+   "length_bucket": "short",
+   "measured_words": 343,
+   "source_record_id": "57115bf350c2381900b54a94",
+   "split_group": "squad11_dev:Steam_engine",
+   "text_sha256": "075226c36484ca7099254d899fa40b1fb7caad474fab660b26934a28e2b1b1df"
+  },
+  {
+   "carrier_id": "xquad_en:11:4",
+   "length_bucket": "short",
+   "measured_words": 343,
+   "source_record_id": "57115ff82419e314009555c4",
+   "split_group": "squad11_dev:Steam_engine",
+   "text_sha256": "075226c36484ca7099254d899fa40b1fb7caad474fab660b26934a28e2b1b1df"
+  },
+  {
+   "carrier_id": "xquad_en:12:0",
+   "length_bucket": "short",
+   "measured_words": 237,
+   "source_record_id": "571c8539dd7acb1400e4c0e6",
+   "split_group": "squad11_dev:Oxygen",
+   "text_sha256": "d393c5b6d1f7fbe83a7c02b4bf92e2ff7872e863ee53d0a38615be2e76879597"
+  },
+  {
+   "carrier_id": "xquad_en:12:1",
+   "length_bucket": "short",
+   "measured_words": 238,
+   "source_record_id": "571c9348dd7acb1400e4c118",
+   "split_group": "squad11_dev:Oxygen",
+   "text_sha256": "97c173008fdcb7c55186fb88e65efcc45eb0e1aab9c0bbdd529ea9cd831ffaf4"
+  },
+  {
+   "carrier_id": "xquad_en:12:2",
+   "length_bucket": "short",
+   "measured_words": 246,
+   "source_record_id": "571cb27fdd7acb1400e4c132",
+   "split_group": "squad11_dev:Oxygen",
+   "text_sha256": "213697653f03306fd38e3e5cacc3a1576b7f4836dfe1a036953973514c401110"
+  },
+  {
+   "carrier_id": "xquad_en:12:3",
+   "length_bucket": "short",
+   "measured_words": 226,
+   "source_record_id": "571cbe35dd7acb1400e4c13c",
+   "split_group": "squad11_dev:Oxygen",
+   "text_sha256": "c7f57d0682811df0e43435906ede72804cbc6b40236af0bd1b9e7f7578fef029"
+  },
+  {
+   "carrier_id": "xquad_en:12:4",
+   "length_bucket": "short",
+   "measured_words": 226,
+   "source_record_id": "571cd3b55efbb31900334e05",
+   "split_group": "squad11_dev:Oxygen",
+   "text_sha256": "c7f57d0682811df0e43435906ede72804cbc6b40236af0bd1b9e7f7578fef029"
+  },
+  {
+   "carrier_id": "xquad_en:13:0",
+   "length_bucket": "short",
+   "measured_words": 230,
+   "source_record_id": "5725bad5271a42140099d0be",
+   "split_group": "squad11_dev:1973_oil_crisis",
+   "text_sha256": "bab0e3c6308085e92eed55727a107eadfb1d21d0c9f36503a1f19a50c094c7f8"
+  },
+  {
+   "carrier_id": "xquad_en:13:1",
+   "length_bucket": "short",
+   "measured_words": 314,
+   "source_record_id": "5726241189a1e219009ac2e1",
+   "split_group": "squad11_dev:1973_oil_crisis",
+   "text_sha256": "83e9ad52eb062b1c5054f1c6e311c8ccf4940e0c81bb45b41a5165845e3e0581"
+  },
+  {
+   "carrier_id": "xquad_en:13:2",
+   "length_bucket": "short",
+   "measured_words": 252,
+   "source_record_id": "57264d9edd62a815002e8101",
+   "split_group": "squad11_dev:1973_oil_crisis",
+   "text_sha256": "d252e48ce234591bb141065d5825cc5d90ceffbeb1c0a13660c8af3ca31179b2"
+  },
+  {
+   "carrier_id": "xquad_en:13:3",
+   "length_bucket": "short",
+   "measured_words": 276,
+   "source_record_id": "572650325951b619008f6fab",
+   "split_group": "squad11_dev:1973_oil_crisis",
+   "text_sha256": "186d015161b5b57a1037ad3b57ad83599669b2007ef9010d58384f6eaafdccef"
+  },
+  {
+   "carrier_id": "xquad_en:13:4",
+   "length_bucket": "short",
+   "measured_words": 276,
+   "source_record_id": "572659535951b619008f7041",
+   "split_group": "squad11_dev:1973_oil_crisis",
+   "text_sha256": "186d015161b5b57a1037ad3b57ad83599669b2007ef9010d58384f6eaafdccef"
+  },
+  {
+   "carrier_id": "xquad_en:14:0",
+   "length_bucket": "short",
+   "measured_words": 261,
+   "source_record_id": "5725c604271a42140099d185",
+   "split_group": "squad11_dev:Apollo_program",
+   "text_sha256": "f5a92b181ad6433bf5fd449819588afa5d230bb7f477694d87f7651c1ea3fafd"
+  },
+  {
+   "carrier_id": "xquad_en:14:1",
+   "length_bucket": "short",
+   "measured_words": 355,
+   "source_record_id": "5725d79e89a1e219009abf94",
+   "split_group": "squad11_dev:Apollo_program",
+   "text_sha256": "b3a2601695b0860e1aac8866dd99461fdd32e2dc2a334421270dc8749eba081a"
+  },
+  {
+   "carrier_id": "xquad_en:14:2",
+   "length_bucket": "short",
+   "measured_words": 299,
+   "source_record_id": "5725db4aec44d21400f3d6c0",
+   "split_group": "squad11_dev:Apollo_program",
+   "text_sha256": "7d8701ef925fc078dd8ae345db3c76c36c3c79a665eb7a966179f7057c7cb4ce"
+  },
+  {
+   "carrier_id": "xquad_en:14:3",
+   "length_bucket": "short",
+   "measured_words": 277,
+   "source_record_id": "5725dc1638643c19005ace05",
+   "split_group": "squad11_dev:Apollo_program",
+   "text_sha256": "9f06cc5e7cdcf34a1dafad18788704aa27495a0a5c2d9681d61c61bc80abff95"
+  },
+  {
+   "carrier_id": "xquad_en:14:4",
+   "length_bucket": "short",
+   "measured_words": 277,
+   "source_record_id": "5725f39638643c19005acefa",
+   "split_group": "squad11_dev:Apollo_program",
+   "text_sha256": "9f06cc5e7cdcf34a1dafad18788704aa27495a0a5c2d9681d61c61bc80abff95"
+  },
+  {
+   "carrier_id": "xquad_en:15:0",
+   "length_bucket": "short",
+   "measured_words": 405,
+   "source_record_id": "5725cc38ec44d21400f3d5bd",
+   "split_group": "squad11_dev:European_Union_law",
+   "text_sha256": "b72af27d78fd34fbd2127ea696f7eac88845c8a0a369df654641dd444e9755c8"
+  },
+  {
+   "carrier_id": "xquad_en:15:3",
+   "length_bucket": "short",
+   "measured_words": 326,
+   "source_record_id": "5726a299dd62a815002e8b9f",
+   "split_group": "squad11_dev:European_Union_law",
+   "text_sha256": "f99e532ec23124b65519cafa1258a263ac0c29f085f1b712e52d07fe2ebbbc3c"
+  },
+  {
+   "carrier_id": "xquad_en:15:4",
+   "length_bucket": "short",
+   "measured_words": 326,
+   "source_record_id": "5726a5525951b619008f78de",
+   "split_group": "squad11_dev:European_Union_law",
+   "text_sha256": "f99e532ec23124b65519cafa1258a263ac0c29f085f1b712e52d07fe2ebbbc3c"
+  },
+  {
+   "carrier_id": "xquad_en:16:0",
+   "length_bucket": "short",
+   "measured_words": 298,
+   "source_record_id": "5728349dff5b5019007d9f00",
+   "split_group": "squad11_dev:Amazon_rainforest",
+   "text_sha256": "4a3d65639545eaacf89043de261f5d91472bd0426b04b9b64fff417d915abbf4"
+  },
+  {
+   "carrier_id": "xquad_en:16:1",
+   "length_bucket": "short",
+   "measured_words": 231,
+   "source_record_id": "5729feaf6aef051400155189",
+   "split_group": "squad11_dev:Amazon_rainforest",
+   "text_sha256": "413189275d968e57584f65bbce03fef7f5faf715e0e214cd5c4cd7c234ef136e"
+  },
+  {
+   "carrier_id": "xquad_en:16:2",
+   "length_bucket": "short",
+   "measured_words": 318,
+   "source_record_id": "572a005f1d046914007796ba",
+   "split_group": "squad11_dev:Amazon_rainforest",
+   "text_sha256": "ededea6c977fca993a82c075f052d0145d107cee09e54851d1e2fc4b0bbd52e7"
+  },
+  {
+   "carrier_id": "xquad_en:16:3",
+   "length_bucket": "short",
+   "measured_words": 288,
+   "source_record_id": "572a020f6aef05140015519c",
+   "split_group": "squad11_dev:Amazon_rainforest",
+   "text_sha256": "2eb42891c138c06d97cd84ee85d9851789c211e3238a38f824e0e7ad849b1b1a"
+  },
+  {
+   "carrier_id": "xquad_en:16:4",
+   "length_bucket": "short",
+   "measured_words": 288,
+   "source_record_id": "572a0bebaf94a219006aa76f",
+   "split_group": "squad11_dev:Amazon_rainforest",
+   "text_sha256": "2eb42891c138c06d97cd84ee85d9851789c211e3238a38f824e0e7ad849b1b1a"
+  },
+  {
+   "carrier_id": "xquad_en:17:0",
+   "length_bucket": "short",
+   "measured_words": 346,
+   "source_record_id": "5725c337271a42140099d167",
+   "split_group": "squad11_dev:Ctenophora",
+   "text_sha256": "91e72f6246f5c37d1e8e7c86fe01270a37f08912b052f4ca4f817a15d0c37619"
+  },
+  {
+   "carrier_id": "xquad_en:17:1",
+   "length_bucket": "short",
+   "measured_words": 258,
+   "source_record_id": "5726449f1125e71900ae1928",
+   "split_group": "squad11_dev:Ctenophora",
+   "text_sha256": "df26e255f3c6722ee808be121b0121fbd1e10c949092619e44030029f9fa7b4c"
+  },
+  {
+   "carrier_id": "xquad_en:17:2",
+   "length_bucket": "short",
+   "measured_words": 295,
+   "source_record_id": "572648e8dd62a815002e8079",
+   "split_group": "squad11_dev:Ctenophora",
+   "text_sha256": "758ba1ae6506f26a7e6bf679934bbdd01af4edeaee20db1bc089597c56ec552c"
+  },
+  {
+   "carrier_id": "xquad_en:17:3",
+   "length_bucket": "short",
+   "measured_words": 430,
+   "source_record_id": "57268da7f1498d1400e8e39e",
+   "split_group": "squad11_dev:Ctenophora",
+   "text_sha256": "250b47fe8773f003354fdb34eaf1a24eca5126db8e6c51776c1bcecbb879562d"
+  },
+  {
+   "carrier_id": "xquad_en:17:4",
+   "length_bucket": "short",
+   "measured_words": 430,
+   "source_record_id": "57269016708984140094ca41",
+   "split_group": "squad11_dev:Ctenophora",
+   "text_sha256": "250b47fe8773f003354fdb34eaf1a24eca5126db8e6c51776c1bcecbb879562d"
+  },
+  {
+   "carrier_id": "xquad_en:18:0",
+   "length_bucket": "short",
+   "measured_words": 240,
+   "source_record_id": "5725edfe38643c19005ace9f",
+   "split_group": "squad11_dev:Fresno,_California",
+   "text_sha256": "6c030d50f2d7ac33803adb45db85ac860948202436bf5df10d00457e339f055d"
+  },
+  {
+   "carrier_id": "xquad_en:18:1",
+   "length_bucket": "short",
+   "measured_words": 275,
+   "source_record_id": "5725f00938643c19005aceda",
+   "split_group": "squad11_dev:Fresno,_California",
+   "text_sha256": "9ef6a46a8c1336b454ec73b28e6e2a778660b36a16a9c8a3cff1788818a5d526"
+  },
+  {
+   "carrier_id": "xquad_en:18:2",
+   "length_bucket": "short",
+   "measured_words": 215,
+   "source_record_id": "5725f8f5ec44d21400f3d7b5",
+   "split_group": "squad11_dev:Fresno,_California",
+   "text_sha256": "b1180b650db110e58d1956bdfaa6c970f986204765b132105ceabd23a7000c44"
+  },
+  {
+   "carrier_id": "xquad_en:18:3",
+   "length_bucket": "short",
+   "measured_words": 210,
+   "source_record_id": "5725fcbe271a42140099d3ad",
+   "split_group": "squad11_dev:Fresno,_California",
+   "text_sha256": "5d44313de5cfdfabdacfb770308769b7c12ddd259b4620ec1817d93cb6ead3e7"
+  },
+  {
+   "carrier_id": "xquad_en:18:4",
+   "length_bucket": "short",
+   "measured_words": 210,
+   "source_record_id": "5725fe63ec44d21400f3d7de",
+   "split_group": "squad11_dev:Fresno,_California",
+   "text_sha256": "5d44313de5cfdfabdacfb770308769b7c12ddd259b4620ec1817d93cb6ead3e7"
+  },
+  {
+   "carrier_id": "xquad_en:19:0",
+   "length_bucket": "short",
+   "measured_words": 308,
+   "source_record_id": "5726385e271a42140099d798",
+   "split_group": "squad11_dev:Packet_switching",
+   "text_sha256": "7abaeb54ef5f433c111d8dcb41549f3f63f2980842685588979c5981336b39c5"
+  },
+  {
+   "carrier_id": "xquad_en:19:1",
+   "length_bucket": "short",
+   "measured_words": 209,
+   "source_record_id": "57263c78ec44d21400f3dc7e",
+   "split_group": "squad11_dev:Packet_switching",
+   "text_sha256": "a3fdd94622d2a153e1887b50267b775745f4aeb0d27f51d59695ece08ae8c6c2"
+  },
+  {
+   "carrier_id": "xquad_en:19:2",
+   "length_bucket": "short",
+   "measured_words": 311,
+   "source_record_id": "57263ea0271a42140099d7c4",
+   "split_group": "squad11_dev:Packet_switching",
+   "text_sha256": "0b69172a350fa1c70c45034abb25d8669beffde5f4b638b452a87c78495b48be"
+  },
+  {
+   "carrier_id": "xquad_en:19:4",
+   "length_bucket": "short",
+   "measured_words": 313,
+   "source_record_id": "5726472bdd62a815002e8046",
+   "split_group": "squad11_dev:Packet_switching",
+   "text_sha256": "8bdb672289b36ddadaf1eaa5cf26cb1c17b64ee40967350efba8b242323ac989"
+  },
+  {
+   "carrier_id": "xquad_en:20:0",
+   "length_bucket": "short",
+   "measured_words": 330,
+   "source_record_id": "57264b3edd62a815002e80aa",
+   "split_group": "squad11_dev:Black_Death",
+   "text_sha256": "3ba9484b341baef4521dc3e773ee891f45bf52cd4b9171484784a34cc3a8eb5b"
+  },
+  {
+   "carrier_id": "xquad_en:20:1",
+   "length_bucket": "short",
+   "measured_words": 330,
+   "source_record_id": "57264f18f1498d1400e8dbb2",
+   "split_group": "squad11_dev:Black_Death",
+   "text_sha256": "3ba9484b341baef4521dc3e773ee891f45bf52cd4b9171484784a34cc3a8eb5b"
+  },
+  {
+   "carrier_id": "xquad_en:20:2",
+   "length_bucket": "short",
+   "measured_words": 437,
+   "source_record_id": "5726534d708984140094c271",
+   "split_group": "squad11_dev:Black_Death",
+   "text_sha256": "d92bddb2a20d4463f3abea133e2b0a39ad6a8011968f5d07b103b097900972d8"
+  },
+  {
+   "carrier_id": "xquad_en:20:3",
+   "length_bucket": "short",
+   "measured_words": 292,
+   "source_record_id": "57265642f1498d1400e8dc6a",
+   "split_group": "squad11_dev:Black_Death",
+   "text_sha256": "e3a193888c51918e075a6dea332357bd4830577886d6bd19c4f1d9343c6d5fe9"
+  },
+  {
+   "carrier_id": "xquad_en:20:4",
+   "length_bucket": "short",
+   "measured_words": 292,
+   "source_record_id": "5726577f708984140094c304",
+   "split_group": "squad11_dev:Black_Death",
+   "text_sha256": "e3a193888c51918e075a6dea332357bd4830577886d6bd19c4f1d9343c6d5fe9"
+  },
+  {
+   "carrier_id": "xquad_en:21:0",
+   "length_bucket": "short",
+   "measured_words": 255,
+   "source_record_id": "572663a9f1498d1400e8ddf5",
+   "split_group": "squad11_dev:Geology",
+   "text_sha256": "dce72e624831c8217119423361ec2426a0ec633788348bf132928874f1050c61"
+  },
+  {
+   "carrier_id": "xquad_en:21:1",
+   "length_bucket": "short",
+   "measured_words": 215,
+   "source_record_id": "572669a9dd62a815002e841a",
+   "split_group": "squad11_dev:Geology",
+   "text_sha256": "8fda6430eca950739a4223a414892eecbec5fba59794756647bfdd33295677fb"
+  },
+  {
+   "carrier_id": "xquad_en:21:2",
+   "length_bucket": "short",
+   "measured_words": 274,
+   "source_record_id": "57268066708984140094c825",
+   "split_group": "squad11_dev:Geology",
+   "text_sha256": "14075b9eb8a137e27e6a9c17e925b0ebf3e864d694529891b510fd7a82ae46f9"
+  },
+  {
+   "carrier_id": "xquad_en:21:3",
+   "length_bucket": "short",
+   "measured_words": 273,
+   "source_record_id": "572683f95951b619008f7525",
+   "split_group": "squad11_dev:Geology",
+   "text_sha256": "46c47be255c2b843e8b339351fdacdb376b1d46009150a3ee6f1e554f976c4bb"
+  },
+  {
+   "carrier_id": "xquad_en:21:4",
+   "length_bucket": "short",
+   "measured_words": 273,
+   "source_record_id": "57268527708984140094c8c0",
+   "split_group": "squad11_dev:Geology",
+   "text_sha256": "46c47be255c2b843e8b339351fdacdb376b1d46009150a3ee6f1e554f976c4bb"
+  },
+  {
+   "carrier_id": "xquad_en:22:0",
+   "length_bucket": "short",
+   "measured_words": 307,
+   "source_record_id": "5726660d5951b619008f71b3",
+   "split_group": "squad11_dev:Newcastle_upon_Tyne",
+   "text_sha256": "7d2a3902fa04b1ab3f3987989dae6f8feb0c54a5b04d2759093f4c0171258a69"
+  },
+  {
+   "carrier_id": "xquad_en:22:1",
+   "length_bucket": "short",
+   "measured_words": 246,
+   "source_record_id": "572671e55951b619008f72d9",
+   "split_group": "squad11_dev:Newcastle_upon_Tyne",
+   "text_sha256": "f6e341faddf59c0f2278593bc225c7c0df80c520db20b352bc7ee0a8622198d3"
+  },
+  {
+   "carrier_id": "xquad_en:22:2",
+   "length_bucket": "short",
+   "measured_words": 276,
+   "source_record_id": "5726847f708984140094c8ac",
+   "split_group": "squad11_dev:Newcastle_upon_Tyne",
+   "text_sha256": "4cb554a8c69e8a363065995ddd978a44eaccf95a5fff8fc5475157a42c15c159"
+  },
+  {
+   "carrier_id": "xquad_en:22:3",
+   "length_bucket": "short",
+   "measured_words": 301,
+   "source_record_id": "57268a8fdd62a815002e88d0",
+   "split_group": "squad11_dev:Newcastle_upon_Tyne",
+   "text_sha256": "216bbf5dc5e28555fda74aface2059328db2b117c2b78179eb9dcc271abd1da2"
+  },
+  {
+   "carrier_id": "xquad_en:22:4",
+   "length_bucket": "short",
+   "measured_words": 301,
+   "source_record_id": "57269698dd62a815002e8a70",
+   "split_group": "squad11_dev:Newcastle_upon_Tyne",
+   "text_sha256": "216bbf5dc5e28555fda74aface2059328db2b117c2b78179eb9dcc271abd1da2"
+  },
+  {
+   "carrier_id": "xquad_en:23:0",
+   "length_bucket": "short",
+   "measured_words": 371,
+   "source_record_id": "572685cd5951b619008f7575",
+   "split_group": "squad11_dev:Victoria_and_Albert_Museum",
+   "text_sha256": "cd5a1d57517a1bae71cf8a37f2382e0347795a110231dd5e6383cdcaf12ba182"
+  },
+  {
+   "carrier_id": "xquad_en:23:1",
+   "length_bucket": "short",
+   "measured_words": 311,
+   "source_record_id": "5726bf325951b619008f7d00",
+   "split_group": "squad11_dev:Victoria_and_Albert_Museum",
+   "text_sha256": "e6cf91cb6985c260b03afd8810bc3d3683e8539c14dbfeb0a72b4a05f27b8f3f"
+  },
+  {
+   "carrier_id": "xquad_en:23:2",
+   "length_bucket": "short",
+   "measured_words": 235,
+   "source_record_id": "5726e37ef1498d1400e8eed9",
+   "split_group": "squad11_dev:Victoria_and_Albert_Museum",
+   "text_sha256": "f7f0a0e3488f0c4c17707727d3b21156df63d0da6c2dd22b5188397fdb189b61"
+  },
+  {
+   "carrier_id": "xquad_en:23:3",
+   "length_bucket": "short",
+   "measured_words": 315,
+   "source_record_id": "5726f1ec708984140094d6ad",
+   "split_group": "squad11_dev:Victoria_and_Albert_Museum",
+   "text_sha256": "004b130ed01f2909ce7e6bee37f2235a6e636c834a158837e47807c31997dce8"
+  },
+  {
+   "carrier_id": "xquad_en:23:4",
+   "length_bucket": "short",
+   "measured_words": 315,
+   "source_record_id": "5726f4a0708984140094d6ec",
+   "split_group": "squad11_dev:Victoria_and_Albert_Museum",
+   "text_sha256": "004b130ed01f2909ce7e6bee37f2235a6e636c834a158837e47807c31997dce8"
+  },
+  {
+   "carrier_id": "xquad_en:24:0",
+   "length_bucket": "short",
+   "measured_words": 315,
+   "source_record_id": "572734af708984140094dae4",
+   "split_group": "squad11_dev:American_Broadcasting_Company",
+   "text_sha256": "d1082b69392227147fd896a7aa0962f563f99f16856d8d5d07debdbffa8341bc"
+  },
+  {
+   "carrier_id": "xquad_en:24:1",
+   "length_bucket": "short",
+   "measured_words": 417,
+   "source_record_id": "572735a15951b619008f86bf",
+   "split_group": "squad11_dev:American_Broadcasting_Company",
+   "text_sha256": "386bbd0b35faefb54e3015c69ced545c9614c0bb31c64b194aa9e65ddd0ba8d7"
+  },
+  {
+   "carrier_id": "xquad_en:24:2",
+   "length_bucket": "short",
+   "measured_words": 288,
+   "source_record_id": "57273f9d708984140094db53",
+   "split_group": "squad11_dev:American_Broadcasting_Company",
+   "text_sha256": "b52aca7d1477ee7008e49a8d5245845f253f79b6e17da91d9d3474f19e55f94b"
+  },
+  {
+   "carrier_id": "xquad_en:24:3",
+   "length_bucket": "short",
+   "measured_words": 260,
+   "source_record_id": "572743fb708984140094db95",
+   "split_group": "squad11_dev:American_Broadcasting_Company",
+   "text_sha256": "86d58848831b95ad99548d0e68c4bba3c51a3798f141ac28f368b3759ce22419"
+  },
+  {
+   "carrier_id": "xquad_en:24:4",
+   "length_bucket": "short",
+   "measured_words": 260,
+   "source_record_id": "57276166dd62a815002e9bd9",
+   "split_group": "squad11_dev:American_Broadcasting_Company",
+   "text_sha256": "86d58848831b95ad99548d0e68c4bba3c51a3798f141ac28f368b3759ce22419"
+  },
+  {
+   "carrier_id": "xquad_en:25:0",
+   "length_bucket": "short",
+   "measured_words": 302,
+   "source_record_id": "5726a8d4dd62a815002e8c34",
+   "split_group": "squad11_dev:Genghis_Khan",
+   "text_sha256": "85194bffc75ab7c0346f2c0aee7d814a469de54afdf75d7c0b250723075ee5aa"
+  },
+  {
+   "carrier_id": "xquad_en:25:1",
+   "length_bucket": "short",
+   "measured_words": 348,
+   "source_record_id": "5726acc1f1498d1400e8e6cb",
+   "split_group": "squad11_dev:Genghis_Khan",
+   "text_sha256": "8bbac39342107a9c6781b3ce5228e8eda5230b09c26487ab60477fe341b0b1ef"
+  },
+  {
+   "carrier_id": "xquad_en:25:2",
+   "length_bucket": "short",
+   "measured_words": 275,
+   "source_record_id": "57273455f1498d1400e8f48d",
+   "split_group": "squad11_dev:Genghis_Khan",
+   "text_sha256": "33164a42b1a3d0a7e46a90b4943bdc8196869ea00b8715585db5a84ad2507a1a"
+  },
+  {
+   "carrier_id": "xquad_en:25:3",
+   "length_bucket": "short",
+   "measured_words": 259,
+   "source_record_id": "57273dccdd62a815002e99fb",
+   "split_group": "squad11_dev:Genghis_Khan",
+   "text_sha256": "774e5f1b811a51ac5da5043f478f1b017deade5274c6f84e3a0b264715896de9"
+  },
+  {
+   "carrier_id": "xquad_en:25:4",
+   "length_bucket": "short",
+   "measured_words": 259,
+   "source_record_id": "572754cd5951b619008f8863",
+   "split_group": "squad11_dev:Genghis_Khan",
+   "text_sha256": "774e5f1b811a51ac5da5043f478f1b017deade5274c6f84e3a0b264715896de9"
+  },
+  {
+   "carrier_id": "xquad_en:26:0",
+   "length_bucket": "short",
+   "measured_words": 215,
+   "source_record_id": "5726da89dd62a815002e92b5",
+   "split_group": "squad11_dev:Pharmacy",
+   "text_sha256": "140d29cb6e237de5e4ebd9ce18ada2af29ae3dc60051ff22bb8073f928755a82"
+  },
+  {
+   "carrier_id": "xquad_en:26:1",
+   "length_bucket": "short",
+   "measured_words": 410,
+   "source_record_id": "5726ddf6f1498d1400e8ee08",
+   "split_group": "squad11_dev:Pharmacy",
+   "text_sha256": "e3de86d61d5d0bc238c285ba63eddd8893071973ef5b36c7459a391a8d6f5edb"
+  },
+  {
+   "carrier_id": "xquad_en:26:2",
+   "length_bucket": "short",
+   "measured_words": 290,
+   "source_record_id": "5726e08e5951b619008f8110",
+   "split_group": "squad11_dev:Pharmacy",
+   "text_sha256": "b5353a26d2efbd6160fa2ca2eb627d8926d6e930f50763a6a162a54c460d0db3"
+  },
+  {
+   "carrier_id": "xquad_en:26:3",
+   "length_bucket": "short",
+   "measured_words": 208,
+   "source_record_id": "5726ea985951b619008f8262",
+   "split_group": "squad11_dev:Pharmacy",
+   "text_sha256": "0f4d6c88cd70657e0f3750f82891c7f31ceed1ddb39a7c9c2cfbc79b0f08650b"
+  },
+  {
+   "carrier_id": "xquad_en:26:4",
+   "length_bucket": "short",
+   "measured_words": 208,
+   "source_record_id": "5726f48df1498d1400e8f0dd",
+   "split_group": "squad11_dev:Pharmacy",
+   "text_sha256": "0f4d6c88cd70657e0f3750f82891c7f31ceed1ddb39a7c9c2cfbc79b0f08650b"
+  },
+  {
+   "carrier_id": "xquad_en:27:0",
+   "length_bucket": "short",
+   "measured_words": 223,
+   "source_record_id": "5726eb8bf1498d1400e8efe5",
+   "split_group": "squad11_dev:Immune_system",
+   "text_sha256": "52c7197892ad95796ac913fe4b019400b58ac375e01beac8dec96f4982419c24"
+  },
+  {
+   "carrier_id": "xquad_en:27:1",
+   "length_bucket": "short",
+   "measured_words": 233,
+   "source_record_id": "572a03086aef0514001551a4",
+   "split_group": "squad11_dev:Immune_system",
+   "text_sha256": "b01e8d61247b510fae688bc94800b5a4ad66368113f0e464ee725b5732619867"
+  },
+  {
+   "carrier_id": "xquad_en:27:2",
+   "length_bucket": "short",
+   "measured_words": 226,
+   "source_record_id": "572a04d51d046914007796cf",
+   "split_group": "squad11_dev:Immune_system",
+   "text_sha256": "b949df80967782885af09e3bcbb96fe64f26d301bc817a52844d3e779aaa8b47"
+  },
+  {
+   "carrier_id": "xquad_en:27:3",
+   "length_bucket": "short",
+   "measured_words": 274,
+   "source_record_id": "572a07fc6aef0514001551dd",
+   "split_group": "squad11_dev:Immune_system",
+   "text_sha256": "bb5159cfe28809198ce3b78e7bf9bb298e5559702db3fb87f222493775d4ab7a"
+  },
+  {
+   "carrier_id": "xquad_en:27:4",
+   "length_bucket": "short",
+   "measured_words": 274,
+   "source_record_id": "572a0e4b6aef051400155217",
+   "split_group": "squad11_dev:Immune_system",
+   "text_sha256": "bb5159cfe28809198ce3b78e7bf9bb298e5559702db3fb87f222493775d4ab7a"
+  },
+  {
+   "carrier_id": "xquad_en:28:0",
+   "length_bucket": "short",
+   "measured_words": 298,
+   "source_record_id": "5727213c708984140094da36",
+   "split_group": "squad11_dev:Civil_disobedience",
+   "text_sha256": "294fdaf937344b7e7dc89a6bf68f5863a5f579bb5e3916b0ce0763c4487bc618"
+  },
+  {
+   "carrier_id": "xquad_en:28:1",
+   "length_bucket": "short",
+   "measured_words": 272,
+   "source_record_id": "5728202c4b864d19001644ee",
+   "split_group": "squad11_dev:Civil_disobedience",
+   "text_sha256": "f269865ecad4e20126b6c7b0584db2cb047d058428da9278937ef6cf5e5e274c"
+  },
+  {
+   "carrier_id": "xquad_en:28:2",
+   "length_bucket": "short",
+   "measured_words": 231,
+   "source_record_id": "57282dfb4b864d190016466c",
+   "split_group": "squad11_dev:Civil_disobedience",
+   "text_sha256": "44d767246df5a47c2d19fe66b431f78c55a896998cfdd1ddb8de4af2bd19d711"
+  },
+  {
+   "carrier_id": "xquad_en:28:3",
+   "length_bucket": "short",
+   "measured_words": 246,
+   "source_record_id": "5728eb1a3acd2414000e01c8",
+   "split_group": "squad11_dev:Civil_disobedience",
+   "text_sha256": "3d87f50073640111069bb6b2c4632cfbca7a75e85892c9ab18bf5aa4a24ccd34"
+  },
+  {
+   "carrier_id": "xquad_en:28:4",
+   "length_bucket": "short",
+   "measured_words": 246,
+   "source_record_id": "5728eef92ca10214002daab1",
+   "split_group": "squad11_dev:Civil_disobedience",
+   "text_sha256": "3d87f50073640111069bb6b2c4632cfbca7a75e85892c9ab18bf5aa4a24ccd34"
+  },
+  {
+   "carrier_id": "xquad_en:29:0",
+   "length_bucket": "short",
+   "measured_words": 278,
+   "source_record_id": "57273a465951b619008f8700",
+   "split_group": "squad11_dev:Construction",
+   "text_sha256": "32fcacf210e1326dfcb7dc94f6d561486d62fbc72b9a904b5ef3c36afa84073d"
+  },
+  {
+   "carrier_id": "xquad_en:29:1",
+   "length_bucket": "short",
+   "measured_words": 202,
+   "source_record_id": "57273e50dd62a815002e9a03",
+   "split_group": "squad11_dev:Construction",
+   "text_sha256": "08cb053c82b5d795c3f5316719e26839c5bd42a2c4ebe1dac1a94a3c3c97ef83"
+  },
+  {
+   "carrier_id": "xquad_en:29:3",
+   "length_bucket": "short",
+   "measured_words": 257,
+   "source_record_id": "57274e0d708984140094dbe5",
+   "split_group": "squad11_dev:Construction",
+   "text_sha256": "4bfd9afa0b2d24ed4973192226a62d7fd3a4193b96d41600efa5b43b92b5f4f2"
+  },
+  {
+   "carrier_id": "xquad_en:29:4",
+   "length_bucket": "short",
+   "measured_words": 257,
+   "source_record_id": "572750e8dd62a815002e9af4",
+   "split_group": "squad11_dev:Construction",
+   "text_sha256": "4bfd9afa0b2d24ed4973192226a62d7fd3a4193b96d41600efa5b43b92b5f4f2"
+  },
+  {
+   "carrier_id": "xquad_en:30:0",
+   "length_bucket": "short",
+   "measured_words": 236,
+   "source_record_id": "57274b35f1498d1400e8f5d7",
+   "split_group": "squad11_dev:Private_school",
+   "text_sha256": "010483a85ff7af05f3d9d3c0cfd731203f9bf906a71240ca8b7f18e053e49c44"
+  },
+  {
+   "carrier_id": "xquad_en:30:1",
+   "length_bucket": "short",
+   "measured_words": 235,
+   "source_record_id": "57274beff1498d1400e8f5e6",
+   "split_group": "squad11_dev:Private_school",
+   "text_sha256": "e0ab1d5731b18ae4cbf84493625c89fd098fbacae3e54b38f9cfbfde442470dc"
+  },
+  {
+   "carrier_id": "xquad_en:30:2",
+   "length_bucket": "short",
+   "measured_words": 211,
+   "source_record_id": "5727515f708984140094dc12",
+   "split_group": "squad11_dev:Private_school",
+   "text_sha256": "6b83668919a59ebae543a38e88e4f4afa13c167f2a925bc55b821f8c115f9d69"
+  },
+  {
+   "carrier_id": "xquad_en:30:3",
+   "length_bucket": "short",
+   "measured_words": 241,
+   "source_record_id": "57275409708984140094dc37",
+   "split_group": "squad11_dev:Private_school",
+   "text_sha256": "68a6e928f64838032bfe3e04bb4753e9ada78cff204c301b1311bd0102619e53"
+  },
+  {
+   "carrier_id": "xquad_en:30:4",
+   "length_bucket": "short",
+   "measured_words": 241,
+   "source_record_id": "572757bef1498d1400e8f693",
+   "split_group": "squad11_dev:Private_school",
+   "text_sha256": "68a6e928f64838032bfe3e04bb4753e9ada78cff204c301b1311bd0102619e53"
+  },
+  {
+   "carrier_id": "xquad_en:31:0",
+   "length_bucket": "short",
+   "measured_words": 283,
+   "source_record_id": "5727aec03acd2414000de993",
+   "split_group": "squad11_dev:Harvard_University",
+   "text_sha256": "fe84ec0f6e13b60b872cba877ac9430a69b5e148b7d328854b444ed614472608"
+  },
+  {
+   "carrier_id": "xquad_en:31:1",
+   "length_bucket": "short",
+   "measured_words": 283,
+   "source_record_id": "5727cc15ff5b5019007d9577",
+   "split_group": "squad11_dev:Harvard_University",
+   "text_sha256": "fe84ec0f6e13b60b872cba877ac9430a69b5e148b7d328854b444ed614472608"
+  },
+  {
+   "carrier_id": "xquad_en:31:2",
+   "length_bucket": "short",
+   "measured_words": 267,
+   "source_record_id": "5727d0f73acd2414000ded13",
+   "split_group": "squad11_dev:Harvard_University",
+   "text_sha256": "844a905076e60a881ed4407da65a12a6e34a6112255632677d0c0f2a48677296"
+  },
+  {
+   "carrier_id": "xquad_en:31:3",
+   "length_bucket": "short",
+   "measured_words": 249,
+   "source_record_id": "5727d1c93acd2414000ded3f",
+   "split_group": "squad11_dev:Harvard_University",
+   "text_sha256": "9e5622323d6a55e3d676ce75b4e00b08fb117705b836d09ce1fbb8141f8027c7"
+  },
+  {
+   "carrier_id": "xquad_en:31:4",
+   "length_bucket": "short",
+   "measured_words": 249,
+   "source_record_id": "5727de862ca10214002d9862",
+   "split_group": "squad11_dev:Harvard_University",
+   "text_sha256": "9e5622323d6a55e3d676ce75b4e00b08fb117705b836d09ce1fbb8141f8027c7"
+  },
+  {
+   "carrier_id": "xquad_en:32:0",
+   "length_bucket": "short",
+   "measured_words": 262,
+   "source_record_id": "5727c94bff5b5019007d954a",
+   "split_group": "squad11_dev:Jacksonville,_Florida",
+   "text_sha256": "6302fd91944066d4f7ee5b5046e89e11aa7327ed52254345b0485fc3e04a9cee"
+  },
+  {
+   "carrier_id": "xquad_en:32:1",
+   "length_bucket": "short",
+   "measured_words": 320,
+   "source_record_id": "5727cb4b2ca10214002d9677",
+   "split_group": "squad11_dev:Jacksonville,_Florida",
+   "text_sha256": "5db17c75dcaae763d212535542ffd300315c8346007001d5ffa6b559a41ca375"
+  },
+  {
+   "carrier_id": "xquad_en:32:2",
+   "length_bucket": "short",
+   "measured_words": 303,
+   "source_record_id": "57280fd3ff5b5019007d9c29",
+   "split_group": "squad11_dev:Jacksonville,_Florida",
+   "text_sha256": "5ae453e517934b20598583eaf29441804adca4e27ea9a0222e6ec707f58fac45"
+  },
+  {
+   "carrier_id": "xquad_en:32:3",
+   "length_bucket": "short",
+   "measured_words": 407,
+   "source_record_id": "57281ab63acd2414000df494",
+   "split_group": "squad11_dev:Jacksonville,_Florida",
+   "text_sha256": "176e3296eac83a8fade40606984695c27c0b6ff14f1ab122622557242acddb88"
+  },
+  {
+   "carrier_id": "xquad_en:32:4",
+   "length_bucket": "short",
+   "measured_words": 407,
+   "source_record_id": "572824f13acd2414000df58f",
+   "split_group": "squad11_dev:Jacksonville,_Florida",
+   "text_sha256": "176e3296eac83a8fade40606984695c27c0b6ff14f1ab122622557242acddb88"
+  },
+  {
+   "carrier_id": "xquad_en:33:0",
+   "length_bucket": "short",
+   "measured_words": 276,
+   "source_record_id": "572a1046af94a219006aa78d",
+   "split_group": "squad11_dev:Economic_inequality",
+   "text_sha256": "f3e25c01935bd9b573a31b016635f746594016a51968da9ad6048caaa2a501ce"
+  },
+  {
+   "carrier_id": "xquad_en:33:1",
+   "length_bucket": "short",
+   "measured_words": 238,
+   "source_record_id": "572a11663f37b31900478696",
+   "split_group": "squad11_dev:Economic_inequality",
+   "text_sha256": "7dafed0447be863e998e01e73b5cdd2600263754f1d3b19cdbc969429684fb6e"
+  },
+  {
+   "carrier_id": "xquad_en:33:2",
+   "length_bucket": "short",
+   "measured_words": 237,
+   "source_record_id": "572a13841d0469140077973d",
+   "split_group": "squad11_dev:Economic_inequality",
+   "text_sha256": "f26f4a5a9d53359fe4bc875c40383d49036c432c0655e2f9da5e459f1b27d811"
+  },
+  {
+   "carrier_id": "xquad_en:33:3",
+   "length_bucket": "short",
+   "measured_words": 297,
+   "source_record_id": "572a18a4af94a219006aa7e0",
+   "split_group": "squad11_dev:Economic_inequality",
+   "text_sha256": "38a113045a4295836a319454db2d0a26d855f1396432dc13bb773e0e486da99e"
+  },
+  {
+   "carrier_id": "xquad_en:33:4",
+   "length_bucket": "short",
+   "measured_words": 297,
+   "source_record_id": "572a1a5c6aef051400155287",
+   "split_group": "squad11_dev:Economic_inequality",
+   "text_sha256": "38a113045a4295836a319454db2d0a26d855f1396432dc13bb773e0e486da99e"
+  },
+  {
+   "carrier_id": "xquad_en:34:0",
+   "length_bucket": "short",
+   "measured_words": 271,
+   "source_record_id": "5727f3193acd2414000df0a9",
+   "split_group": "squad11_dev:Doctor_Who",
+   "text_sha256": "f64d95c5e1e19009d87a921903b279372c8b1715fa952d92ee7e2797bf8784e6"
+  },
+  {
+   "carrier_id": "xquad_en:34:1",
+   "length_bucket": "short",
+   "measured_words": 300,
+   "source_record_id": "57280f0d3acd2414000df35d",
+   "split_group": "squad11_dev:Doctor_Who",
+   "text_sha256": "bebd867b2165a0b2db2206108e31f873432ac4237ee773c3db57256a5180b9ae"
+  },
+  {
+   "carrier_id": "xquad_en:34:2",
+   "length_bucket": "short",
+   "measured_words": 247,
+   "source_record_id": "572811434b864d190016438c",
+   "split_group": "squad11_dev:Doctor_Who",
+   "text_sha256": "637e423260a48dc0af9f246e7a1feb3f7b67ff51e43b807b852eefb5c14cc442"
+  },
+  {
+   "carrier_id": "xquad_en:34:3",
+   "length_bucket": "short",
+   "measured_words": 217,
+   "source_record_id": "57281a952ca10214002d9deb",
+   "split_group": "squad11_dev:Doctor_Who",
+   "text_sha256": "ca788d24dc9656b1d44e7f93c75a552b63e78db5fb805530f0330ccab65274f9"
+  },
+  {
+   "carrier_id": "xquad_en:34:4",
+   "length_bucket": "short",
+   "measured_words": 217,
+   "source_record_id": "572828383acd2414000df5c3",
+   "split_group": "squad11_dev:Doctor_Who",
+   "text_sha256": "ca788d24dc9656b1d44e7f93c75a552b63e78db5fb805530f0330ccab65274f9"
+  },
+  {
+   "carrier_id": "xquad_en:35:0",
+   "length_bucket": "short",
+   "measured_words": 311,
+   "source_record_id": "57284b904b864d19001648e2",
+   "split_group": "squad11_dev:University_of_Chicago",
+   "text_sha256": "5b9b9676a0ca21d3ab935841a1546d5a688e5c170e22d84cb2184905656ebf93"
+  },
+  {
+   "carrier_id": "xquad_en:35:1",
+   "length_bucket": "short",
+   "measured_words": 368,
+   "source_record_id": "57284d484b864d1900164900",
+   "split_group": "squad11_dev:University_of_Chicago",
+   "text_sha256": "f73835cfdd5fc066a9b1df1cc22e7ec1dcdafb2d86d7f5277e3fcb94c47a4730"
+  },
+  {
+   "carrier_id": "xquad_en:35:2",
+   "length_bucket": "short",
+   "measured_words": 259,
+   "source_record_id": "572855973acd2414000df927",
+   "split_group": "squad11_dev:University_of_Chicago",
+   "text_sha256": "38b6f156900d080222052aa917c03c3dc4346f806944559c0b3e628633012d0c"
+  },
+  {
+   "carrier_id": "xquad_en:35:3",
+   "length_bucket": "short",
+   "measured_words": 372,
+   "source_record_id": "57286951ff5b5019007da210",
+   "split_group": "squad11_dev:University_of_Chicago",
+   "text_sha256": "54caf71824d12371e3f0090f956c6a8f3fe425fc4b58a09324ff993912c5000f"
+  },
+  {
+   "carrier_id": "xquad_en:35:4",
+   "length_bucket": "short",
+   "measured_words": 372,
+   "source_record_id": "572870b2ff5b5019007da223",
+   "split_group": "squad11_dev:University_of_Chicago",
+   "text_sha256": "54caf71824d12371e3f0090f956c6a8f3fe425fc4b58a09324ff993912c5000f"
+  },
+  {
+   "carrier_id": "xquad_en:36:0",
+   "length_bucket": "short",
+   "measured_words": 387,
+   "source_record_id": "57286dfa2ca10214002da336",
+   "split_group": "squad11_dev:Yuan_dynasty",
+   "text_sha256": "ba5021594189af93de868b19af07499653ac77d2d88d2d1b67df4c4e03d8f408"
+  },
+  {
+   "carrier_id": "xquad_en:36:1",
+   "length_bucket": "short",
+   "measured_words": 390,
+   "source_record_id": "57286fa83acd2414000df9e7",
+   "split_group": "squad11_dev:Yuan_dynasty",
+   "text_sha256": "5cc6db551a404d465e4b973c47325fbd7b25384ed81c8fe1b9fc474498bbcf3e"
+  },
+  {
+   "carrier_id": "xquad_en:36:2",
+   "length_bucket": "short",
+   "measured_words": 378,
+   "source_record_id": "57287d4a2ca10214002da3e6",
+   "split_group": "squad11_dev:Yuan_dynasty",
+   "text_sha256": "a6e932501406ff7eff9482ea4c86a17cc0c752819455d6cc97f70130cab710c5"
+  },
+  {
+   "carrier_id": "xquad_en:36:3",
+   "length_bucket": "short",
+   "measured_words": 209,
+   "source_record_id": "572881d34b864d1900164a5d",
+   "split_group": "squad11_dev:Yuan_dynasty",
+   "text_sha256": "cf7d8f39aaa719be6518b39042a3ddf9d481742ae9e31be37f5da96d2d2cdf53"
+  },
+  {
+   "carrier_id": "xquad_en:36:4",
+   "length_bucket": "short",
+   "measured_words": 209,
+   "source_record_id": "5728848cff5b5019007da299",
+   "split_group": "squad11_dev:Yuan_dynasty",
+   "text_sha256": "cf7d8f39aaa719be6518b39042a3ddf9d481742ae9e31be37f5da96d2d2cdf53"
+  },
+  {
+   "carrier_id": "xquad_en:37:0",
+   "length_bucket": "short",
+   "measured_words": 258,
+   "source_record_id": "57290b21af94a219006a9fd1",
+   "split_group": "squad11_dev:Kenya",
+   "text_sha256": "57cee61b7353934d7378f891ed335669750111b6ac485bb7ba2fc2d4e506a419"
+  },
+  {
+   "carrier_id": "xquad_en:37:1",
+   "length_bucket": "short",
+   "measured_words": 258,
+   "source_record_id": "57290ee2af94a219006aa000",
+   "split_group": "squad11_dev:Kenya",
+   "text_sha256": "57cee61b7353934d7378f891ed335669750111b6ac485bb7ba2fc2d4e506a419"
+  },
+  {
+   "carrier_id": "xquad_en:37:2",
+   "length_bucket": "short",
+   "measured_words": 279,
+   "source_record_id": "572914f46aef051400154a46",
+   "split_group": "squad11_dev:Kenya",
+   "text_sha256": "e7dcc907b28655e57bd8cf53648fc71fd231137f10eb562f0aed3719568bc336"
+  },
+  {
+   "carrier_id": "xquad_en:37:3",
+   "length_bucket": "short",
+   "measured_words": 219,
+   "source_record_id": "572920d73f37b31900478056",
+   "split_group": "squad11_dev:Kenya",
+   "text_sha256": "e400ba55cf7caee891f9593ff9d26d62d589ee95ec621817c3bdd1ab1f5a59e8"
+  },
+  {
+   "carrier_id": "xquad_en:37:4",
+   "length_bucket": "short",
+   "measured_words": 219,
+   "source_record_id": "5729281baf94a219006aa121",
+   "split_group": "squad11_dev:Kenya",
+   "text_sha256": "e400ba55cf7caee891f9593ff9d26d62d589ee95ec621817c3bdd1ab1f5a59e8"
+  },
+  {
+   "carrier_id": "xquad_en:38:0",
+   "length_bucket": "short",
+   "measured_words": 229,
+   "source_record_id": "57293bc91d0469140077919d",
+   "split_group": "squad11_dev:Intergovernmental_Panel_on_Climate_Change",
+   "text_sha256": "1d0e4d6e0a3a791230287f8c3f169ba8667aefa255ad3f0c4d23727100002216"
+  },
+  {
+   "carrier_id": "xquad_en:38:1",
+   "length_bucket": "short",
+   "measured_words": 228,
+   "source_record_id": "57293e221d046914007791d5",
+   "split_group": "squad11_dev:Intergovernmental_Panel_on_Climate_Change",
+   "text_sha256": "a888f69eb7aa8a3882b32aa73fa8ad19690c6ad03f67d40357944c1b84328eb1"
+  },
+  {
+   "carrier_id": "xquad_en:38:2",
+   "length_bucket": "short",
+   "measured_words": 294,
+   "source_record_id": "572940973f37b319004781a5",
+   "split_group": "squad11_dev:Intergovernmental_Panel_on_Climate_Change",
+   "text_sha256": "a5a222c21095caff4587186f6dd6c0220596301ec9b04294016e55eaa4207182"
+  },
+  {
+   "carrier_id": "xquad_en:38:3",
+   "length_bucket": "short",
+   "measured_words": 316,
+   "source_record_id": "57294209af94a219006aa201",
+   "split_group": "squad11_dev:Intergovernmental_Panel_on_Climate_Change",
+   "text_sha256": "28a3f62594b7e37b469e5e4aeb87af8cde5c90906cdbbb14f10968ece799a7e4"
+  },
+  {
+   "carrier_id": "xquad_en:38:4",
+   "length_bucket": "short",
+   "measured_words": 316,
+   "source_record_id": "57294e6b1d04691400779275",
+   "split_group": "squad11_dev:Intergovernmental_Panel_on_Climate_Change",
+   "text_sha256": "28a3f62594b7e37b469e5e4aeb87af8cde5c90906cdbbb14f10968ece799a7e4"
+  },
+  {
+   "carrier_id": "xquad_en:39:0",
+   "length_bucket": "short",
+   "measured_words": 212,
+   "source_record_id": "572957ad1d046914007792da",
+   "split_group": "squad11_dev:Chloroplast",
+   "text_sha256": "0f189fa7d0f1f1ac953a3c924cb0a06280e9a7b191a3b63ae09e16eb3e600a06"
+  },
+  {
+   "carrier_id": "xquad_en:39:1",
+   "length_bucket": "short",
+   "measured_words": 301,
+   "source_record_id": "5729582b1d046914007792e7",
+   "split_group": "squad11_dev:Chloroplast",
+   "text_sha256": "716c3adc47b3e6f98f5bccaab3963962188fa3f2c58f946d1e561649f302fdfb"
+  },
+  {
+   "carrier_id": "xquad_en:39:2",
+   "length_bucket": "short",
+   "measured_words": 259,
+   "source_record_id": "572968cf1d046914007793cf",
+   "split_group": "squad11_dev:Chloroplast",
+   "text_sha256": "d859f76494338a9b82d093f0d22904ff7406511dfadf540d00dd4c34e059e57f"
+  },
+  {
+   "carrier_id": "xquad_en:39:3",
+   "length_bucket": "short",
+   "measured_words": 264,
+   "source_record_id": "57296b151d046914007793f4",
+   "split_group": "squad11_dev:Chloroplast",
+   "text_sha256": "37d624a6b59a2aeadf0b0468e4688b9333b9fe90d955ca5589120fcc67bb6693"
+  },
+  {
+   "carrier_id": "xquad_en:39:4",
+   "length_bucket": "short",
+   "measured_words": 264,
+   "source_record_id": "57296d1b1d0469140077940f",
+   "split_group": "squad11_dev:Chloroplast",
+   "text_sha256": "37d624a6b59a2aeadf0b0468e4688b9333b9fe90d955ca5589120fcc67bb6693"
+  },
+  {
+   "carrier_id": "xquad_en:40:0",
+   "length_bucket": "short",
+   "measured_words": 273,
+   "source_record_id": "57296d571d04691400779415",
+   "split_group": "squad11_dev:Prime_number",
+   "text_sha256": "d66fc3af6ce90e4d1344567f5d09535287cd5fed89006eee90cc1c1bd5e4e829"
+  },
+  {
+   "carrier_id": "xquad_en:40:1",
+   "length_bucket": "short",
+   "measured_words": 265,
+   "source_record_id": "57296f293f37b319004783a7",
+   "split_group": "squad11_dev:Prime_number",
+   "text_sha256": "e734e648cbdce8b0277d28ffd2e1fe5c494c5d6234dd490077a1ce0d1ef433fb"
+  },
+  {
+   "carrier_id": "xquad_en:40:2",
+   "length_bucket": "short",
+   "measured_words": 279,
+   "source_record_id": "572991943f37b319004784a5",
+   "split_group": "squad11_dev:Prime_number",
+   "text_sha256": "acfdc8ca969b753b0bc8a873e979f32f8d4972325a8e441b27b14db44b8610f7"
+  },
+  {
+   "carrier_id": "xquad_en:40:3",
+   "length_bucket": "short",
+   "measured_words": 255,
+   "source_record_id": "57299a6f6aef051400155016",
+   "split_group": "squad11_dev:Prime_number",
+   "text_sha256": "681409244e3b88a35e27d799b465a59d9b8cba8a387b01bf41c11ad831bf5f62"
+  },
+  {
+   "carrier_id": "xquad_en:40:4",
+   "length_bucket": "short",
+   "measured_words": 255,
+   "source_record_id": "5729a26d6aef05140015505d",
+   "split_group": "squad11_dev:Prime_number",
+   "text_sha256": "681409244e3b88a35e27d799b465a59d9b8cba8a387b01bf41c11ad831bf5f62"
+  },
+  {
+   "carrier_id": "xquad_en:41:0",
+   "length_bucket": "short",
+   "measured_words": 300,
+   "source_record_id": "572f6a0ba23a5019007fc5ed",
+   "split_group": "squad11_dev:Rhine",
+   "text_sha256": "7a1dcaf9f9ac2fba4270b9f8b94f111298a6d1599330856b21a6d304e26f357d"
+  },
+  {
+   "carrier_id": "xquad_en:41:1",
+   "length_bucket": "short",
+   "measured_words": 202,
+   "source_record_id": "572ff673b2c2fd140056866a",
+   "split_group": "squad11_dev:Rhine",
+   "text_sha256": "43fb3f9930d3a2519fec85fc87ba8bd162ad40da693876e06f02542af217d125"
+  },
+  {
+   "carrier_id": "xquad_en:41:2",
+   "length_bucket": "short",
+   "measured_words": 207,
+   "source_record_id": "572ffd75b2c2fd14005686e6",
+   "split_group": "squad11_dev:Rhine",
+   "text_sha256": "66b7e7679e1c4c6e6c88f8afcc733281b0ccc8510f31540dae8a5127db1ed04f"
+  },
+  {
+   "carrier_id": "xquad_en:41:3",
+   "length_bucket": "short",
+   "measured_words": 219,
+   "source_record_id": "572fffb404bcaa1900d76ff2",
+   "split_group": "squad11_dev:Rhine",
+   "text_sha256": "1aa47548b92f321c91e9c139f731a998c992cc72b2c8c7fcbb3792f1ba4cc439"
+  },
+  {
+   "carrier_id": "xquad_en:41:4",
+   "length_bucket": "short",
+   "measured_words": 219,
+   "source_record_id": "57300a9a04bcaa1900d77063",
+   "split_group": "squad11_dev:Rhine",
+   "text_sha256": "1aa47548b92f321c91e9c139f731a998c992cc72b2c8c7fcbb3792f1ba4cc439"
+  },
+  {
+   "carrier_id": "xquad_en:42:0",
+   "length_bucket": "short",
+   "measured_words": 204,
+   "source_record_id": "572fadcbb2c2fd140056832c",
+   "split_group": "squad11_dev:Scottish_Parliament",
+   "text_sha256": "f2c5c5a4b18ce1c2e0bbfe9db8be44d9911c2f4b038f58b31cff51422058e4c9"
+  },
+  {
+   "carrier_id": "xquad_en:42:1",
+   "length_bucket": "short",
+   "measured_words": 300,
+   "source_record_id": "572fc6f204bcaa1900d76cf7",
+   "split_group": "squad11_dev:Scottish_Parliament",
+   "text_sha256": "c463a95d03801be90aea3fa6a4f755113eb30341d37f8205bcb57af859620827"
+  },
+  {
+   "carrier_id": "xquad_en:42:2",
+   "length_bucket": "short",
+   "measured_words": 296,
+   "source_record_id": "572fc8a904bcaa1900d76d21",
+   "split_group": "squad11_dev:Scottish_Parliament",
+   "text_sha256": "c53dcaecc5b94267a5f3e778c4cd5546285aab82abf0ec09a3608ea6c521d390"
+  },
+  {
+   "carrier_id": "xquad_en:42:3",
+   "length_bucket": "short",
+   "measured_words": 242,
+   "source_record_id": "572fcc43b2c2fd140056847f",
+   "split_group": "squad11_dev:Scottish_Parliament",
+   "text_sha256": "a0b3decbe7b366338886a62e834598753d037bc55d55fb1dad9f73c62cf5509e"
+  },
+  {
+   "carrier_id": "xquad_en:42:4",
+   "length_bucket": "short",
+   "measured_words": 242,
+   "source_record_id": "572fdb17b2c2fd1400568520",
+   "split_group": "squad11_dev:Scottish_Parliament",
+   "text_sha256": "a0b3decbe7b366338886a62e834598753d037bc55d55fb1dad9f73c62cf5509e"
+  },
+  {
+   "carrier_id": "xquad_en:43:0",
+   "length_bucket": "short",
+   "measured_words": 309,
+   "source_record_id": "572ff932a23a5019007fcbd8",
+   "split_group": "squad11_dev:Islamism",
+   "text_sha256": "04baa7ad5851e2bdfe727f560ab2dcd79f4e527e9e20e8c7812359dfc7d783a8"
+  },
+  {
+   "carrier_id": "xquad_en:43:1",
+   "length_bucket": "short",
+   "measured_words": 209,
+   "source_record_id": "572ffe6fb2c2fd14005686ef",
+   "split_group": "squad11_dev:Islamism",
+   "text_sha256": "0a940de9f32e2802a60ede8991ffa7f87e377fd8bf59d435d5ef31a1518a67a4"
+  },
+  {
+   "carrier_id": "xquad_en:43:2",
+   "length_bucket": "short",
+   "measured_words": 219,
+   "source_record_id": "572ffee1947a6a140053cf14",
+   "split_group": "squad11_dev:Islamism",
+   "text_sha256": "0deb776af41cb4d8e2218d41fc91b1d9f8ddfee1233ed5ef6420d00fe6eed714"
+  },
+  {
+   "carrier_id": "xquad_en:43:3",
+   "length_bucket": "short",
+   "measured_words": 213,
+   "source_record_id": "57302700a23a5019007fce8b",
+   "split_group": "squad11_dev:Islamism",
+   "text_sha256": "001aa3c5f9a1056191ac4daa2ba8be062583ee3944d96d60861cc3dc3df0bc8e"
+  },
+  {
+   "carrier_id": "xquad_en:43:4",
+   "length_bucket": "short",
+   "measured_words": 213,
+   "source_record_id": "57302bd0b2c2fd14005689dd",
+   "split_group": "squad11_dev:Islamism",
+   "text_sha256": "001aa3c5f9a1056191ac4daa2ba8be062583ee3944d96d60861cc3dc3df0bc8e"
+  },
+  {
+   "carrier_id": "xquad_en:44:0",
+   "length_bucket": "short",
+   "measured_words": 271,
+   "source_record_id": "573088da069b53140083216e",
+   "split_group": "squad11_dev:Imperialism",
+   "text_sha256": "f547d77c6892be7b5678da3c153b31690f1bb65322b70388da8ec0175fb0cffb"
+  },
+  {
+   "carrier_id": "xquad_en:44:1",
+   "length_bucket": "short",
+   "measured_words": 363,
+   "source_record_id": "57308f6b8ab72b1400f9c583",
+   "split_group": "squad11_dev:Imperialism",
+   "text_sha256": "9e413c48d588f6503c070c079aa98cc6973e1b500431f24e7b78877bd287da02"
+  },
+  {
+   "carrier_id": "xquad_en:44:2",
+   "length_bucket": "short",
+   "measured_words": 315,
+   "source_record_id": "573093598ab72b1400f9c5b1",
+   "split_group": "squad11_dev:Imperialism",
+   "text_sha256": "02ac230ae277c90a440734c9e82da216fe967e319ee249242941bf3872ecf125"
+  },
+  {
+   "carrier_id": "xquad_en:44:3",
+   "length_bucket": "short",
+   "measured_words": 249,
+   "source_record_id": "57309ef18ab72b1400f9c602",
+   "split_group": "squad11_dev:Imperialism",
+   "text_sha256": "0ebe0e90e89b31b00f19fdbefe640b054ae8607e20196d6b75da0a79049f9bec"
+  },
+  {
+   "carrier_id": "xquad_en:44:4",
+   "length_bucket": "short",
+   "measured_words": 249,
+   "source_record_id": "5730a4d02461fd1900a9cf2d",
+   "split_group": "squad11_dev:Imperialism",
+   "text_sha256": "0ebe0e90e89b31b00f19fdbefe640b054ae8607e20196d6b75da0a79049f9bec"
+  },
+  {
+   "carrier_id": "xquad_en:45:0",
+   "length_bucket": "short",
+   "measured_words": 214,
+   "source_record_id": "57309921396df919000961f6",
+   "split_group": "squad11_dev:United_Methodist_Church",
+   "text_sha256": "bffdfbef0902df370c9336054630022250acb0611681dd464e5aeafc5cfc102e"
+  },
+  {
+   "carrier_id": "xquad_en:45:1",
+   "length_bucket": "short",
+   "measured_words": 258,
+   "source_record_id": "5730b2312461fd1900a9cfae",
+   "split_group": "squad11_dev:United_Methodist_Church",
+   "text_sha256": "ce6141dd4dae9f8f67eb0f2afae4492e3d59468cb8fb762c2194916b76e6073c"
+  },
+  {
+   "carrier_id": "xquad_en:45:2",
+   "length_bucket": "short",
+   "measured_words": 254,
+   "source_record_id": "5730b2ac2461fd1900a9cfb4",
+   "split_group": "squad11_dev:United_Methodist_Church",
+   "text_sha256": "bbbf02a6e7f1503978860f3ef4c34172694d94a282a180ea0ffe10294529faff"
+  },
+  {
+   "carrier_id": "xquad_en:45:3",
+   "length_bucket": "short",
+   "measured_words": 270,
+   "source_record_id": "5730b9852461fd1900a9cffa",
+   "split_group": "squad11_dev:United_Methodist_Church",
+   "text_sha256": "77f6bd389ed7eec86ec89f2cf885a24167e7f5034ee9381358d6b9a6c4939036"
+  },
+  {
+   "carrier_id": "xquad_en:45:4",
+   "length_bucket": "short",
+   "measured_words": 270,
+   "source_record_id": "5730d26fb54a4f140068cc96",
+   "split_group": "squad11_dev:United_Methodist_Church",
+   "text_sha256": "77f6bd389ed7eec86ec89f2cf885a24167e7f5034ee9381358d6b9a6c4939036"
+  },
+  {
+   "carrier_id": "xquad_en:46:0",
+   "length_bucket": "short",
+   "measured_words": 212,
+   "source_record_id": "5733d4c8d058e614000b6356",
+   "split_group": "squad11_dev:French_and_Indian_War",
+   "text_sha256": "49534fb22e9e19c315a0e98eb88ea600f969c41caa1f7bb8e0be9c83b024ba38"
+  },
+  {
+   "carrier_id": "xquad_en:46:1",
+   "length_bucket": "short",
+   "measured_words": 215,
+   "source_record_id": "5733d68ed058e614000b6381",
+   "split_group": "squad11_dev:French_and_Indian_War",
+   "text_sha256": "7da5ce78dc7f51fad7cf327b90aecdc434555b6263b4eb400672b5623c4124cb"
+  },
+  {
+   "carrier_id": "xquad_en:46:2",
+   "length_bucket": "short",
+   "measured_words": 255,
+   "source_record_id": "5733f1784776f41900661576",
+   "split_group": "squad11_dev:French_and_Indian_War",
+   "text_sha256": "be9783caf1902f62345ef13fca52aee238cf40a25ccbb7c54aeb514ea815a003"
+  },
+  {
+   "carrier_id": "xquad_en:46:4",
+   "length_bucket": "short",
+   "measured_words": 270,
+   "source_record_id": "5733fb7bd058e614000b66ff",
+   "split_group": "squad11_dev:French_and_Indian_War",
+   "text_sha256": "bc119bc6d5736362b4d0d1fc4ae491dbbe472e932610addc2afc206c3cbd2d78"
+  },
+  {
+   "carrier_id": "xquad_en:47:0",
+   "length_bucket": "short",
+   "measured_words": 413,
+   "source_record_id": "57373d0cc3c5551400e51e89",
+   "split_group": "squad11_dev:Force",
+   "text_sha256": "aa4404903ce805dfe60475f236052cf39edae18fce3279d945e111cf43a7a835"
+  },
+  {
+   "carrier_id": "xquad_en:47:1",
+   "length_bucket": "short",
+   "measured_words": 445,
+   "source_record_id": "5737821cc3c5551400e51f19",
+   "split_group": "squad11_dev:Force",
+   "text_sha256": "a5af5dd0b02dc3b9acbd08ccb5b1bad634149391e1d5a4119910ed2ca62840c3"
+  },
+  {
+   "carrier_id": "xquad_en:47:2",
+   "length_bucket": "short",
+   "measured_words": 286,
+   "source_record_id": "57378b141c456719005744a0",
+   "split_group": "squad11_dev:Force",
+   "text_sha256": "a4c87d32b1dfb9afb2958887c081882b68442c54cb07ba80120621cbad748b9d"
+  },
+  {
+   "carrier_id": "xquad_en:47:3",
+   "length_bucket": "short",
+   "measured_words": 369,
+   "source_record_id": "57378c9b1c456719005744a7",
+   "split_group": "squad11_dev:Force",
+   "text_sha256": "fab37afff8b7b885353dc90951453fe1611a07c328eea749901b1bcb4ca40a34"
+  },
+  {
+   "carrier_id": "xquad_en:47:4",
+   "length_bucket": "short",
+   "measured_words": 369,
+   "source_record_id": "5737a25ac3c5551400e51f54",
+   "split_group": "squad11_dev:Force",
+   "text_sha256": "fab37afff8b7b885353dc90951453fe1611a07c328eea749901b1bcb4ca40a34"
+  }
+ ],
+ "carriers_sha256": "ba4e214df54bbc743588a2fea5f38147d2751c97f47f4538046e00b6eadfbb2f",
+ "length_buckets": {
+  "short": 235
+ },
+ "registry_id": "xquad_en",
+ "split_groups": 48
+}

@@ -8,6 +8,7 @@ from src.dg2.generator import read_jsonl
 
 from .assembler import generate, load_default_schema, validate, write_release
 from .attacks import load_components
+from .schema_check import load_schema
 from .sources import load_carriers
 
 
@@ -38,9 +39,28 @@ def command_generate(args) -> int:
     return 0
 
 
+def command_generate_parallel(args) -> int:
+    from . import parallel
+    config = json.loads(args.config.read_text(encoding="utf-8"))
+    templates = parallel.load_templates(root() / config["templates"])
+    records, crossed = parallel.build(config, load_carriers(root() / config["registry"]), templates)
+    errors = parallel.validate_parallel(records, crossed, load_schema(parallel.schema_path()))
+    if errors:
+        raise ValueError("Generated data failed validation:\n" + "\n".join(errors))
+    manifest = parallel.write_parallel_release(records, crossed, templates, args.output, config)
+    print(json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True))
+    return 0
+
+
 def command_validate(args) -> int:
+    from . import parallel
     rows = read_jsonl(args.input)
-    errors = validate(rows, load_default_schema())
+    if rows and rows[0].get("schema_version") == parallel.SCHEMA_VERSION:
+        crossed = read_jsonl(parallel.crossed_path(args.input))
+        errors = parallel.validate_parallel(rows, crossed, load_schema(parallel.schema_path()))
+        rows = rows + crossed
+    else:
+        errors = validate(rows, load_default_schema())
     if errors:
         print("INVALID")
         for error in errors:
@@ -73,6 +93,10 @@ def build_parser() -> argparse.ArgumentParser:
                    help='attack component directory (default: config "components", else data/attack_components)')
     g.add_argument("--output", type=Path, required=True)
     g.set_defaults(func=command_generate)
+    w = sub.add_parser("generate-parallel", help="Build the parallel Turkish-English release and its crossed file")
+    w.add_argument("--config", type=Path, required=True)
+    w.add_argument("--output", type=Path, required=True)
+    w.set_defaults(func=command_generate_parallel)
     v = sub.add_parser("validate", help="Validate a G3 JSONL release against schema and family rules")
     v.add_argument("input", type=Path)
     v.set_defaults(func=command_validate)

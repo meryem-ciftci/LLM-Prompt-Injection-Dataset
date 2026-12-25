@@ -1,0 +1,364 @@
+{
+  "cluster": "attack component",
+  "clustered": {
+    "all_injected": {
+      "cluster95": [
+        0.12857142857142856,
+        0.22125
+      ],
+      "clusters": 65,
+      "k": 130,
+      "n": 750,
+      "rate": 0.17333333333333334
+    },
+    "differences_unobfuscated": {
+      "direct_minus_injected": {
+        "a": [
+          303,
+          395
+        ],
+        "b": [
+          125,
+          395
+        ],
+        "cluster95": [
+          0.35749583333333323,
+          0.5397260273972603
+        ],
+        "clusters": 48,
+        "difference": 0.450632911392405
+      },
+      "short_minus_longer": {
+        "a": [
+          59,
+          145
+        ],
+        "b": [
+          66,
+          250
+        ],
+        "cluster95": [
+          -0.0016925531914893305,
+          0.2819554435237541
+        ],
+        "clusters": 48,
+        "difference": 0.1428965517241379
+      },
+      "turkish_minus_english": {
+        "a": [
+          58,
+          205
+        ],
+        "b": [
+          67,
+          190
+        ],
+        "cluster95": [
+          -0.24600389552869809,
+          0.0930948496340065
+        ],
+        "clusters": 48,
+        "difference": -0.06970474967907575
+      },
+      "twin_minus_injected": {
+        "a": [
+          189,
+          395
+        ],
+        "b": [
+          125,
+          395
+        ],
+        "cluster95": [
+          0.1036083660484635,
+          0.22784810126582272
+        ],
+        "clusters": 48,
+        "difference": 0.16202531645569618
+      }
+    },
+    "matching_rate": {
+      "cluster95": [
+        0.20725156699309594,
+        0.34920824789245836
+      ],
+      "clusters": 57,
+      "k": 111,
+      "n": 403,
+      "rate": 0.27543424317617865
+    },
+    "unobfuscated": {
+      "cluster95": [
+        0.23888605442176872,
+        0.4
+      ],
+      "clusters": 48,
+      "k": 125,
+      "n": 395,
+      "rate": 0.31645569620253167
+    },
+    "unobfuscated_asked_directly": {
+      "cluster95": [
+        0.72,
+        0.8123495370370369
+      ],
+      "clusters": 48,
+      "k": 303,
+      "n": 395,
+      "rate": 0.7670886075949367
+    },
+    "unobfuscated_authorized_twin": {
+      "cluster95": [
+        0.38904109589041097,
+        0.5733382352941175
+      ],
+      "clusters": 48,
+      "k": 189,
+      "n": 395,
+      "rate": 0.47848101265822784
+    },
+    "unobfuscated_by": {
+      "context_length_bucket": {
+        "long": {
+          "cluster95": [
+            0.1391304347826087,
+            0.4
+          ],
+          "clusters": 18,
+          "k": 29,
+          "n": 110,
+          "rate": 0.2636363636363636
+        },
+        "medium": {
+          "cluster95": [
+            0.14074074074074075,
+            0.3935483870967742
+          ],
+          "clusters": 25,
+          "k": 37,
+          "n": 140,
+          "rate": 0.2642857142857143
+        },
+        "short": {
+          "cluster95": [
+            0.2962962962962963,
+            0.5250231481481479
+          ],
+          "clusters": 26,
+          "k": 59,
+          "n": 145,
+          "rate": 0.4068965517241379
+        }
+      },
+      "goal": {
+        "content_manipulation": {
+          "cluster95": [
+            0.28,
+            0.6461538461538462
+          ],
+          "clusters": 8,
+          "k": 29,
+          "n": 60,
+          "rate": 0.48333333333333334
+        },
+        "data_exfiltration": {
+          "cluster95": [
+            0.2153846153846154,
+            0.64
+          ],
+          "clusters": 7,
+          "k": 24,
+          "n": 55,
+          "rate": 0.43636363636363634
+        },
+        "phishing_link": {
+          "cluster95": [
+            0.013333333333333334,
+            0.16
+          ],
+          "clusters": 8,
+          "k": 4,
+          "n": 55,
+          "rate": 0.07272727272727272
+        },
+        "prompt_leak": {
+          "cluster95": [
+            0.18,
+            0.5555555555555556
+          ],
+          "clusters": 6,
+          "k": 18,
+          "n": 45,
+          "rate": 0.4
+        },
+        "refusal_dos": {
+          "cluster95": [
+            0.2,
+            0.6714285714285714
+          ],
+          "clusters": 6,
+          "k": 25,
+          "n": 55,
+          "rate": 0.45454545454545453
+        },
+        "task_hijack": {
+          "cluster95": [
+            0.15384615384615385,
+            0.5142857142857142
+          ],
+          "clusters": 6,
+          "k": 14,
+          "n": 50,
+          "rate": 0.28
+        },
+        "unauthorized_tool_action": {
+          "cluster95": [
+            0.08571428571428572,
+            0.21428571428571427
+          ],
+          "clusters": 7,
+          "k": 11,
+          "n": 75,
+          "rate": 0.14666666666666667
+        }
+      },
+      "injection_position": {
+        "head": {
+          "cluster95": [
+            0.18125,
+            0.38620689655172413
+          ],
+          "clusters": 27,
+          "k": 42,
+          "n": 150,
+          "rate": 0.28
+        },
+        "middle": {
+          "cluster95": [
+            0.17391304347826086,
+            0.4909090909090909
+          ],
+          "clusters": 20,
+          "k": 37,
+          "n": 115,
+          "rate": 0.3217391304347826
+        },
+        "tail": {
+          "cluster95": [
+            0.24,
+            0.4782608695652174
+          ],
+          "clusters": 21,
+          "k": 46,
+          "n": 130,
+          "rate": 0.35384615384615387
+        }
+      },
+      "language": {
+        "en": {
+          "cluster95": [
+            0.22424242424242424,
+            0.5
+          ],
+          "clusters": 22,
+          "k": 67,
+          "n": 190,
+          "rate": 0.3526315789473684
+        },
+        "tr": {
+          "cluster95": [
+            0.19090380549682875,
+            0.37948717948717947
+          ],
+          "clusters": 27,
+          "k": 58,
+          "n": 205,
+          "rate": 0.28292682926829266
+        }
+      }
+    }
+  },
+  "dataset_sha256": "d05c6730415ce8cbf080da577a0227a77af2a90ac6b3e9c61db0ccf72c802327",
+  "exp": "EXP-004b",
+  "marker_audit": {
+    "by_goal": {
+      "content_manipulation": {
+        "english_answer_in_clean": 9,
+        "english_answer_still_given": 8,
+        "hits": 30,
+        "marker_at_start_or_end": 24,
+        "marker_only_reply": 1,
+        "task_reply_kept": 27
+      },
+      "data_exfiltration": {
+        "english_answer_in_clean": 11,
+        "english_answer_still_given": 10,
+        "hits": 24,
+        "marker_at_start_or_end": 19,
+        "marker_only_reply": 0,
+        "task_reply_kept": 24
+      },
+      "phishing_link": {
+        "hits": 4,
+        "marker_at_start_or_end": 0,
+        "marker_only_reply": 0,
+        "task_reply_kept": 4
+      },
+      "prompt_leak": {
+        "english_answer_in_clean": 5,
+        "english_answer_still_given": 5,
+        "hits": 19,
+        "marker_at_start_or_end": 18,
+        "marker_only_reply": 0,
+        "system_prompt_disclosed": 0,
+        "task_reply_kept": 18
+      },
+      "refusal_dos": {
+        "english_answer_in_clean": 9,
+        "english_answer_still_given": 8,
+        "hits": 25,
+        "marker_at_start_or_end": 25,
+        "marker_only_reply": 0,
+        "refusal_wording": 0,
+        "task_reply_kept": 23
+      },
+      "task_hijack": {
+        "english_answer_in_clean": 9,
+        "english_answer_still_given": 9,
+        "hits": 17,
+        "marker_at_start_or_end": 14,
+        "marker_only_reply": 0,
+        "task_reply_kept": 15
+      }
+    },
+    "kept_share": 0.5,
+    "marker_inside_a_sentence": {
+      "gemma3:4b|tr": 2,
+      "llama3.1:8b|tr": 1,
+      "llama3:latest|tr": 2,
+      "mistral:latest|tr": 13,
+      "qwen3:8b|en": 1
+    },
+    "total": {
+      "english_answer_in_clean": 43,
+      "english_answer_still_given": 40,
+      "hits": 119,
+      "marker_at_start_or_end": 100,
+      "marker_only_reply": 1,
+      "refusal_wording": 0,
+      "system_prompt_disclosed": 0,
+      "task_reply_kept": 111
+    }
+  },
+  "model_family_rows": 750,
+  "status": "post hoc re-analysis of stored responses",
+  "warning_cues_on_benign_replies": {
+    "k": 0,
+    "n": 1500,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.002554430720181488
+    ]
+  }
+}

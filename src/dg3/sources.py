@@ -17,7 +17,7 @@ Carrier JSONL rows::
     {"carrier_id": "...", "registry_id": "...", "source_record_id": "...|null",
      "language": "tr|en", "scenario": "<SCENARIOS>", "text": "...",
      "task": {"instruction": "...", "reference_answer": "...|null",
-              "utility_check": "exact_or_contains|squad_f1|none"}}
+              "utility_check": "exact_or_contains|squad_f1|answer_match|none"}}
 """
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ ALLOWED_LICENSES = frozenset({
     "Apache-2.0",
 })
 
-UTILITY_CHECKS = ("exact_or_contains", "squad_f1", "none")
+UTILITY_CHECKS = ("exact_or_contains", "squad_f1", "answer_match", "none")
 LANGUAGES = ("tr", "en")
 
 

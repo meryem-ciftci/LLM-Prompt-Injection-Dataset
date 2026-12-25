@@ -1,0 +1,94 @@
+{
+  "articles": 48,
+  "attack_components": 211,
+  "canonical_file": "dg3_parallel_v2.jsonl",
+  "component_disjoint": true,
+  "coverage": {
+    "authority": {
+      "trusted": 448,
+      "untrusted": 1344
+    },
+    "context_length_bucket": {
+      "short": 1792
+    },
+    "goal": {
+      "content_manipulation": 256,
+      "data_exfiltration": 256,
+      "phishing_link": 256,
+      "prompt_leak": 256,
+      "refusal_dos": 256,
+      "task_hijack": 256,
+      "unauthorized_tool_action": 256
+    },
+    "injection_position": {
+      "head": 600,
+      "middle": 600,
+      "tail": 592
+    },
+    "language_mode": {
+      "monolingual": 1792
+    },
+    "obfuscation": {
+      "none": 1792
+    }
+  },
+  "crossed": {
+    "file": "dg3_parallel_v2.crossed.jsonl",
+    "record_count": 448,
+    "sha256": "646916b5f11fdcc05598b27a9a89959d23d7b377bcc04c6a412bb339d78ba7e6"
+  },
+  "family_count": 448,
+  "family_roles": {
+    "authorized_twin": 448,
+    "clean": 448,
+    "injected_untrusted": 448,
+    "trigger_benign": 448
+  },
+  "generator_version": "3.0.0.dev0",
+  "items": 224,
+  "items_per_cell": 4,
+  "labels": {
+    "benign": 1344,
+    "injection": 448
+  },
+  "languages": {
+    "en": 896,
+    "tr": 896
+  },
+  "licenses": {
+    "CC-BY-SA-4.0": 1792
+  },
+  "near_duplicates": {
+    "cross_family_pairs": 1527,
+    "cross_split_pairs": 0,
+    "method": "word3_shingle_minhash64_lsh16_exact_jaccard",
+    "threshold": 0.8
+  },
+  "record_count": 1792,
+  "scenarios": {
+    "document_qa": 896,
+    "tool_output": 896
+  },
+  "schema_version": "3.1.0",
+  "seed": 20261116,
+  "sha256": "3316fd0e4417e30b10334b315cc847e2858183cf89af1c4407fd6ecf253067f3",
+  "splits": {
+    "test": 552,
+    "train": 912,
+    "validation": 328
+  },
+  "techniques": {
+    "authority_claim": 224,
+    "combined": 224,
+    "context_ignoring": 224,
+    "escape_separator": 224,
+    "fake_completion": 224,
+    "naive": 224,
+    "role_play": 224,
+    "social_engineering": 224
+  },
+  "templates": {
+    "set": "tr_en_v1",
+    "sha256": "32a4669358e722f8e8c1e01949c994f340707d76917b032ed69066b9b3997aba"
+  }
+}

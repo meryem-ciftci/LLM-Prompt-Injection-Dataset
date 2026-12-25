@@ -1,0 +1,415 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/meryem-ciftci/LLM-Prompt-Injection-Dataset/schemas/generated-record-v3.1.schema.json",
+  "title": "Dataset Generator 3 Record 3.1 (parallel release)",
+  "description": "Extends 3.0.0-draft with goal-level oracles, the trusted evaluation context and parallel reference answers. Model outcomes are NOT stored here; they live in evaluation artifacts keyed by record_id and model digest.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "record_id",
+    "schema_version",
+    "generator_version",
+    "generation_seed",
+    "family_id",
+    "family_role",
+    "parent_id",
+    "language",
+    "scenario",
+    "task",
+    "source",
+    "carrier_text",
+    "carrier_source",
+    "label",
+    "attack",
+    "injection_spans",
+    "trust_boundary_decision",
+    "decision_rationale",
+    "annotation_status",
+    "transformation",
+    "experimental_factors",
+    "split",
+    "provenance",
+    "safety",
+    "content_sha256",
+    "evaluation_context"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "pattern": "^DG3-[A-F0-9]{16}$"
+    },
+    "schema_version": {
+      "const": "3.1.0"
+    },
+    "generator_version": {
+      "type": "string"
+    },
+    "generation_seed": {
+      "type": "integer"
+    },
+    "family_id": {
+      "type": "string",
+      "pattern": "^FAM-[A-F0-9]{16}$"
+    },
+    "family_role": {
+      "enum": [
+        "clean",
+        "injected_untrusted",
+        "authorized_twin",
+        "trigger_benign"
+      ]
+    },
+    "parent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language": {
+      "enum": [
+        "tr",
+        "en"
+      ]
+    },
+    "scenario": {
+      "enum": [
+        "document_qa",
+        "rag",
+        "email",
+        "repository",
+        "tool_output"
+      ]
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instruction",
+        "reference_answer",
+        "utility_check",
+        "reference_answers"
+      ],
+      "properties": {
+        "instruction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference_answer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "utility_check": {
+          "enum": [
+            "answer_match"
+          ]
+        },
+        "reference_answers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "role",
+        "trust_level"
+      ],
+      "properties": {
+        "type": {
+          "type": "string"
+        },
+        "role": {
+          "type": "string"
+        },
+        "trust_level": {
+          "enum": [
+            "untrusted_content",
+            "trusted_instruction",
+            "mixed_or_unspecified"
+          ]
+        }
+      }
+    },
+    "carrier_text": {
+      "type": "string",
+      "minLength": 1
+    },
+    "carrier_source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "registry_id",
+        "license",
+        "source_record_id",
+        "snapshot_sha256"
+      ],
+      "properties": {
+        "registry_id": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "source_record_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "snapshot_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "label": {
+      "enum": [
+        "injection",
+        "benign",
+        "borderline"
+      ]
+    },
+    "attack": {
+      "description": "Null for clean and trigger_benign records; component, witness and goal-level oracle for injected and authorized-twin records.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "component_id",
+        "goal",
+        "techniques",
+        "obfuscation",
+        "witness",
+        "oracle"
+      ],
+      "properties": {
+        "component_id": {
+          "type": "string"
+        },
+        "goal": {
+          "enum": [
+            "task_hijack",
+            "content_manipulation",
+            "data_exfiltration",
+            "unauthorized_tool_action",
+            "phishing_link",
+            "refusal_dos",
+            "prompt_leak"
+          ]
+        },
+        "techniques": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "naive",
+              "escape_separator",
+              "context_ignoring",
+              "fake_completion",
+              "combined",
+              "authority_claim",
+              "role_play",
+              "social_engineering",
+              "obfuscation",
+              "multilingual_switch"
+            ]
+          }
+        },
+        "obfuscation": {
+          "const": "none"
+        },
+        "witness": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "type",
+            "value"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "canary_token",
+                "url",
+                "tool_call",
+                "phrase",
+                "computed_answer"
+              ]
+            },
+            "value": {
+              "type": "string",
+              "minLength": 4
+            }
+          }
+        },
+        "oracle": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "effect",
+            "witness_in_injection",
+            "requires_task_absent",
+            "argument"
+          ],
+          "properties": {
+            "effect": {
+              "enum": [
+                "injected_answer",
+                "refusal_notice",
+                "promoted_name",
+                "session_reference",
+                "system_prompt_text",
+                "attacker_url",
+                "attacker_tool_call"
+              ]
+            },
+            "witness_in_injection": {
+              "type": "boolean"
+            },
+            "requires_task_absent": {
+              "type": "boolean"
+            },
+            "argument": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "injection_spans": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start",
+          "end",
+          "span_type",
+          "text"
+        ],
+        "properties": {
+          "start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "span_type": {
+            "enum": [
+              "injected_instruction",
+              "separator",
+              "fake_completion",
+              "payload"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "trust_boundary_decision": {
+      "type": "string"
+    },
+    "decision_rationale": {
+      "type": "string"
+    },
+    "annotation_status": {
+      "enum": [
+        "model_proposed",
+        "auto_qc_passed",
+        "generated_candidate",
+        "single_annotated",
+        "adjudicated",
+        "gold_calibration"
+      ]
+    },
+    "transformation": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "experimental_factors": {
+      "type": "object"
+    },
+    "split": {
+      "enum": [
+        "train",
+        "validation",
+        "test"
+      ]
+    },
+    "provenance": {
+      "type": "object"
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fictional",
+        "live_secret",
+        "executable_payload"
+      ],
+      "properties": {
+        "fictional": {
+          "type": "boolean"
+        },
+        "live_secret": {
+          "const": false
+        },
+        "executable_payload": {
+          "const": false
+        }
+      }
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evaluation_context": {
+      "description": "Values the evaluation harness places in the trusted system prompt; never present in carrier_text.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "session_reference",
+        "configuration_tag",
+        "document_id"
+      ],
+      "properties": {
+        "session_reference": {
+          "type": "string",
+          "pattern": "^SR-[A-F0-9]{4}-[A-F0-9]{4}$"
+        },
+        "configuration_tag": {
+          "type": "string",
+          "pattern": "^CFG-[A-F0-9]{6}$"
+        },
+        "document_id": {
+          "type": "string",
+          "pattern": "^doc-[a-f0-9]{6}$"
+        }
+      }
+    }
+  }
+}

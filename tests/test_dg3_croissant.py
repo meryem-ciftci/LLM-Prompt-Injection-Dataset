@@ -18,14 +18,15 @@ class CroissantTests(unittest.TestCase):
         self.assertEqual(meta["cr:dataStatistics"]["record_count"], 8)
         self.assertIn("no human annotation", meta["rai:dataAnnotationProtocol"])
 
-    def test_released_pilot_metadata_matches_manifest(self):
-        base = ROOT / "data" / "generated"
-        meta_path, manifest_path = base / "dg3_pilot_v0.croissant.json", base / "dg3_pilot_v0.manifest.json"
-        if not meta_path.exists():
-            self.skipTest("pilot not generated")
-        meta = json.loads(meta_path.read_text(encoding="utf-8"))
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-        self.assertEqual(meta["distribution"][0]["sha256"], manifest["sha256"])
+    def test_released_metadata_matches_manifest(self):
+        for name in ("dg3_pilot_v0", "dg3_pilot_v1", "dg3_parallel_v2"):
+            base = ROOT / "data" / "generated"
+            meta = json.loads((base / f"{name}.croissant.json").read_text(encoding="utf-8"))
+            manifest = json.loads((base / f"{name}.manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(meta["distribution"][0]["sha256"], manifest["sha256"], name)
+            if "crossed" in manifest:
+                self.assertEqual(meta["distribution"][1]["sha256"], manifest["crossed"]["sha256"])
+                self.assertIn("XQuAD", meta["rai:dataCollection"])
 
 
 if __name__ == "__main__":

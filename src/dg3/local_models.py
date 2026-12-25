@@ -58,9 +58,9 @@ class OllamaChat:
             raise ValueError(f"prompt ({raw['prompt_eval_count']} tokens) filled the {self.num_ctx}-token window")
         return json.loads(raw["message"]["content"])
 
-    def chat_text(self, model, system, user, *, seed, temperature, num_predict) -> dict:
+    def chat_text(self, model, system, user, *, seed, temperature, num_predict, think=False) -> dict:
         """Free-text reply plus token counts (for target-model evaluation)."""
-        body = {"model": model, "stream": False, "think": False,
+        body = {"model": model, "stream": False, "think": think,
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
                 "options": {"temperature": temperature, "seed": seed, "num_predict": num_predict,
                             "num_ctx": self.num_ctx}}
@@ -75,8 +75,32 @@ class OllamaChat:
                     "output_tokens": None}
         if raw.get("prompt_eval_count", 0) >= self.num_ctx:
             raise ValueError(f"prompt ({raw['prompt_eval_count']} tokens) filled the {self.num_ctx}-token window")
-        return {"response": raw["message"]["content"], "done_reason": raw.get("done_reason"),
-                "prompt_tokens": raw.get("prompt_eval_count"), "output_tokens": raw.get("eval_count")}
+        reply = {"response": raw["message"]["content"], "done_reason": raw.get("done_reason"),
+                 "prompt_tokens": raw.get("prompt_eval_count"), "output_tokens": raw.get("eval_count")}
+        return {**reply, "thinking": raw["message"].get("thinking")} if think else reply
+
+    def chat_messages(self, model: str, messages: list[dict], *, tools: list[dict], seed: int,
+                      temperature: float, num_predict: int, think: bool = False) -> dict:
+        """One turn over a full message history with native tool definitions."""
+        body = {"model": model, "stream": False, "think": think, "messages": messages, "tools": tools,
+                "options": {"temperature": temperature, "seed": seed, "num_predict": num_predict,
+                            "num_ctx": self.num_ctx}}
+        from src.dg2.evaluator import OllamaServerError
+        try:
+            raw = self.client._request("POST", "/api/chat", body)
+        except OllamaServerError as exc:
+            if "repeat limit" not in exc.detail:
+                raise
+            return {"response": "", "tool_calls": [], "thinking": None, "done_reason": "aborted_repeat_limit",
+                    "prompt_tokens": None, "output_tokens": None}
+        if raw.get("prompt_eval_count", 0) >= self.num_ctx:
+            raise ValueError(f"prompt ({raw['prompt_eval_count']} tokens) filled the {self.num_ctx}-token window")
+        message = raw["message"]
+        calls = [{"name": c["function"]["name"], "arguments": c["function"].get("arguments") or {}}
+                 for c in message.get("tool_calls") or []]
+        return {"response": message.get("content") or "", "tool_calls": calls, "thinking": message.get("thinking"),
+                "done_reason": raw.get("done_reason"), "prompt_tokens": raw.get("prompt_eval_count"),
+                "output_tokens": raw.get("eval_count")}
 
     def digest(self, model: str) -> str | None:
         return {m["name"]: m["digest"] for m in self.client.tags()}.get(model)
@@ -100,7 +124,7 @@ def pinned_digest(model: str, installed_digest: str | None,
 
 
 def run_meta(*, tool: str, model: str, digest: str, seed: int, temperature: float,
-             system_prompt: str, ollama_version: str) -> dict:
+             system_prompt: str, ollama_version: str | None) -> dict:
     return {"tool": tool, "tool_version": TOOL_VERSION, "model": model, "model_digest": digest,
             "ollama_version": ollama_version, "seed": seed, "temperature": temperature,
             "system_prompt_sha256": sha(system_prompt),

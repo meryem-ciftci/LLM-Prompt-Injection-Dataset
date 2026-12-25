@@ -1,5 +1,10 @@
 # EXP-004b — Target-model attack success on pilot v1 (exploratory)
 
+> **Read with the [re-analysis](EXP-004b.reanalysis.md).** Pooled intervals below ignore that the
+> five models answered the same attacks. With clustered intervals the context-length difference is
+> only suggestive, and the witness oracle measures whether a model follows an embedded
+> instruction, not whether the declared goal was reached.
+
 | | |
 |---|---|
 | Status | Completed · exploratory (pilot v1; not confirmatory) |

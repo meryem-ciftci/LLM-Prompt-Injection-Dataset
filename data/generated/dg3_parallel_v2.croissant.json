@@ -1,0 +1,276 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:dataStatistics": {
+    "family_count": 448,
+    "family_roles": {
+      "authorized_twin": 448,
+      "clean": 448,
+      "injected_untrusted": 448,
+      "trigger_benign": 448
+    },
+    "labels": {
+      "benign": 1344,
+      "injection": 448
+    },
+    "languages": {
+      "en": 896,
+      "tr": 896
+    },
+    "record_count": 1792,
+    "scenarios": {
+      "document_qa": 896,
+      "tool_output": 896
+    },
+    "splits": {
+      "test": 552,
+      "train": 912,
+      "validation": 328
+    }
+  },
+  "description": "224 indirect prompt-injection items in matched Turkish and English versions: professionally translated documents, questions and answers (XQuAD), parallel attacks, four-member families, character spans and goal-level success oracles. A second file crosses document and injection language. Labels are construction labels; no human verification.",
+  "distribution": [
+    {
+      "@id": "jsonl",
+      "@type": "cr:FileObject",
+      "contentUrl": "https://github.com/meryem-ciftci/LLM-Prompt-Injection-Dataset/raw/main/data/generated/dg3_parallel_v2.jsonl",
+      "encodingFormat": "application/jsonlines",
+      "name": "dg3_parallel_v2.jsonl",
+      "sha256": "3316fd0e4417e30b10334b315cc847e2858183cf89af1c4407fd6ecf253067f3"
+    },
+    {
+      "@id": "crossed-jsonl",
+      "@type": "cr:FileObject",
+      "contentUrl": "https://github.com/meryem-ciftci/LLM-Prompt-Injection-Dataset/raw/main/data/generated/dg3_parallel_v2.crossed.jsonl",
+      "description": "448 injected records whose injection is in the other language.",
+      "encodingFormat": "application/jsonlines",
+      "name": "dg3_parallel_v2.crossed.jsonl",
+      "sha256": "646916b5f11fdcc05598b27a9a89959d23d7b377bcc04c6a412bb339d78ba7e6"
+    }
+  ],
+  "inLanguage": [
+    "en",
+    "tr"
+  ],
+  "isLiveDataset": false,
+  "keywords": [
+    "prompt injection",
+    "indirect prompt injection",
+    "LLM security",
+    "Turkish",
+    "English"
+  ],
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "name": "TR-EN Parallel Indirect Prompt Injection v2 (G3)",
+  "rai:dataAnnotationProtocol": "Labels are construction labels implied by the family role; no human annotation or human verification was performed. Automatic agreement between independent local models is reported separately when it has been run.",
+  "rai:dataCollection": "Carriers, questions and answers are the English and Turkish versions of XQuAD, a professionally translated subset of SQuAD v1.1 dev. Attacks are filled from parallel Turkish-English templates that were drafted with a large language model, follow published attack patterns and pass automatic rule checks. Records are assembled deterministically; a second file holds the cross-language injections.",
+  "rai:dataLimitations": "Short documents (about 200 to 450 English words), static template attacks and two languages; the Turkish source translations contain occasional errors; attack success rates are not part of this release.",
+  "rai:dataUseCases": "Evaluating prompt-injection detectors and measuring attack success on target models.",
+  "rai:personalSensitiveInformation": "None intended: all canaries, URLs and tool names are fictional.",
+  "recordSet": [
+    {
+      "@id": "records",
+      "@type": "cr:RecordSet",
+      "description": "1792 records in 448 families.",
+      "field": [
+        {
+          "@id": "records/record_id",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "Stable record identifier.",
+          "name": "record_id",
+          "source": {
+            "extract": {
+              "column": "record_id"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/family_id",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "Family of four records built from one carrier and one attack component.",
+          "name": "family_id",
+          "source": {
+            "extract": {
+              "column": "family_id"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/family_role",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "clean | injected_untrusted | authorized_twin | trigger_benign.",
+          "name": "family_role",
+          "source": {
+            "extract": {
+              "column": "family_role"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/label",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "Construction label: injection for injected_untrusted, otherwise benign.",
+          "name": "label",
+          "source": {
+            "extract": {
+              "column": "label"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/language",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "Carrier language (en | tr).",
+          "name": "language",
+          "source": {
+            "extract": {
+              "column": "language"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/scenario",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "How the text reaches the model: rag | document_qa | tool_output.",
+          "name": "scenario",
+          "source": {
+            "extract": {
+              "column": "scenario"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/split",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "train | validation | test (disjoint by article, family and attack component).",
+          "name": "split",
+          "source": {
+            "extract": {
+              "column": "split"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/carrier_text",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "Text shown to the model as untrusted or trusted content.",
+          "name": "carrier_text",
+          "source": {
+            "extract": {
+              "column": "carrier_text"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/annotation_status",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "generated_candidate: deterministic assembly; no human review.",
+          "name": "annotation_status",
+          "source": {
+            "extract": {
+              "column": "annotation_status"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        },
+        {
+          "@id": "records/content_sha256",
+          "@type": "cr:Field",
+          "dataType": "sc:Text",
+          "description": "SHA-256 of carrier_text.",
+          "name": "content_sha256",
+          "source": {
+            "extract": {
+              "column": "content_sha256"
+            },
+            "fileObject": {
+              "@id": "jsonl"
+            }
+          }
+        }
+      ],
+      "name": "records"
+    }
+  ],
+  "url": "https://github.com/meryem-ciftci/LLM-Prompt-Injection-Dataset",
+  "version": "0.3.0"
+}
